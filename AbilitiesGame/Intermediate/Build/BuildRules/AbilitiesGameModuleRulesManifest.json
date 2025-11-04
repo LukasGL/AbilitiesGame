@@ -1,0 +1,8 @@
+{
+	"SourceFiles": [
+		"D:\\UnrealProjects\\AbilitiesGame\\AbilitiesGame\\Source\\AbilitiesGame\\AbilitiesGame.Build.cs",
+		"D:\\UnrealProjects\\AbilitiesGame\\AbilitiesGame\\Source\\AbilitiesGame.Target.cs",
+		"D:\\UnrealProjects\\AbilitiesGame\\AbilitiesGame\\Source\\AbilitiesGameEditor.Target.cs"
+	],
+	"EngineVersion": "5.3.2"
+}
