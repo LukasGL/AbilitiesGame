@@ -75,5 +75,14 @@
     <ClInclude Include="..\..\Source\AbilitiesGame\Core\AGPlayerController_Base.h">
       <Filter>Source\AbilitiesGame\Core</Filter>
     </ClInclude>
+    <Filter Include="Source\AbilitiesGame\MyAbilitySystem">
+      <UniqueIdentifier>{49D77242-CB4A-3E0C-A45E-183FE0A7BC39}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\AbilitiesGame\MyAbilitySystem\MyAbilitySystemComponent.cpp">
+      <Filter>Source\AbilitiesGame\MyAbilitySystem</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\AbilitiesGame\MyAbilitySystem\MyAbilitySystemComponent.h">
+      <Filter>Source\AbilitiesGame\MyAbilitySystem</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>

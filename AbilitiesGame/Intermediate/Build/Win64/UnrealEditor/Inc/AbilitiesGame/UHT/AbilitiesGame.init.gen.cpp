@@ -17,13 +17,13 @@ void EmptyLinkFunctionForGeneratedCodeAbilitiesGame_init() {}
 				nullptr,
 				0,
 				PKG_CompiledIn | 0x00000000,
-				0xC38D1D9F,
-				0x432EA4C8,
+				0x7933CB6F,
+				0x56DB30F5,
 				METADATA_PARAMS(0, nullptr)
 			};
 			UECodeGen_Private::ConstructUPackage(Z_Registration_Info_UPackage__Script_AbilitiesGame.OuterSingleton, PackageParams);
 		}
 		return Z_Registration_Info_UPackage__Script_AbilitiesGame.OuterSingleton;
 	}
-	static FRegisterCompiledInInfo Z_CompiledInDeferPackage_UPackage__Script_AbilitiesGame(Z_Construct_UPackage__Script_AbilitiesGame, TEXT("/Script/AbilitiesGame"), Z_Registration_Info_UPackage__Script_AbilitiesGame, CONSTRUCT_RELOAD_VERSION_INFO(FPackageReloadVersionInfo, 0xC38D1D9F, 0x432EA4C8));
+	static FRegisterCompiledInInfo Z_CompiledInDeferPackage_UPackage__Script_AbilitiesGame(Z_Construct_UPackage__Script_AbilitiesGame, TEXT("/Script/AbilitiesGame"), Z_Registration_Info_UPackage__Script_AbilitiesGame, CONSTRUCT_RELOAD_VERSION_INFO(FPackageReloadVersionInfo, 0x7933CB6F, 0x56DB30F5));
 PRAGMA_ENABLE_DEPRECATION_WARNINGS

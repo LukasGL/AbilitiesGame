@@ -9,7 +9,16 @@
 				"D:/UnrealProjects/AbilitiesGame/AbilitiesGame/Content/AbilitiesGame/Core/GM_AbilitiesGame.uasset",
 				"D:/UnrealProjects/AbilitiesGame/AbilitiesGame/Content/AbilitiesGame/Core/PC_Abilities.uasset",
 				"D:/UnrealProjects/AbilitiesGame/AbilitiesGame/Content/ThirdPerson/Maps/ThirdPersonMap.umap",
-				"D:/UnrealProjects/AbilitiesGame/AbilitiesGame/Content/AbilitiesGame/Characters/BP_AbilitiesCharacter.uasset"
+				"D:/UnrealProjects/AbilitiesGame/AbilitiesGame/Content/AbilitiesGame/Characters/BP_AbilitiesCharacter.uasset",
+				"D:/UnrealProjects/AbilitiesGame/AbilitiesGame/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset",
+				"D:/UnrealProjects/AbilitiesGame/AbilitiesGame/Content/AbilitiesGame/Input/Actions/IA_Jump.uasset",
+				"D:/UnrealProjects/AbilitiesGame/AbilitiesGame/Content/AbilitiesGame/Input/Actions/IA_Look.uasset",
+				"D:/UnrealProjects/AbilitiesGame/AbilitiesGame/Content/AbilitiesGame/Input/Actions/IA_Move.uasset",
+				"D:/UnrealProjects/AbilitiesGame/AbilitiesGame/Content/AbilitiesGame/Input/IMC_Default.uasset",
+				"D:/UnrealProjects/AbilitiesGame/AbilitiesGame/Content/ThirdPerson/Input/IMC_Default.uasset",
+				"D:/UnrealProjects/AbilitiesGame/AbilitiesGame/Content/ThirdPerson/Input/Actions/IA_Move.uasset",
+				"D:/UnrealProjects/AbilitiesGame/AbilitiesGame/Content/ThirdPerson/Input/Actions/IA_Look.uasset",
+				"D:/UnrealProjects/AbilitiesGame/AbilitiesGame/Content/ThirdPerson/Input/Actions/IA_Jump.uasset"
 			]
 		}
 	]
