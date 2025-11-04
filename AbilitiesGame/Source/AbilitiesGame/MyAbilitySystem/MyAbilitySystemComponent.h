@@ -7,7 +7,7 @@
 #include "MyAbilitySystemComponent.generated.h"
 
 
-UCLASS( ClassGroup=(Custom), meta=(BlueprintSpawnableComponent) )
+UCLASS(Blueprintable ,ClassGroup=(Custom), meta=(BlueprintSpawnableComponent) )
 class ABILITIESGAME_API UMyAbilitySystemComponent : public UActorComponent
 {
 	GENERATED_BODY()
