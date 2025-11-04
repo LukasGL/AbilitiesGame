@@ -10,7 +10,7 @@
  * 
  */
 UCLASS(Blueprintable)
-class ABILITIESGAME_API UMASAbility_Base : public UObject
+class ABILITIESGAME_API AMASAbility_Base : public AActor
 {
 	GENERATED_BODY()
 	
