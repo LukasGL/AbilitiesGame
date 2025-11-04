@@ -5,7 +5,11 @@
 			"guid": "00000000000000000000000000000000",
 			"description": "Default Uncontrolled Changelist",
 			"files": [
-				"D:/UnrealProjects/AbilitiesGame/AbilitiesGame/Content/StarterContent/Architecture/Floor_400x400.uasset"
+				"D:/UnrealProjects/AbilitiesGame/AbilitiesGame/Content/StarterContent/Architecture/Floor_400x400.uasset",
+				"D:/UnrealProjects/AbilitiesGame/AbilitiesGame/Content/AbilitiesGame/Core/GM_AbilitiesGame.uasset",
+				"D:/UnrealProjects/AbilitiesGame/AbilitiesGame/Content/AbilitiesGame/Core/PC_Abilities.uasset",
+				"D:/UnrealProjects/AbilitiesGame/AbilitiesGame/Content/ThirdPerson/Maps/ThirdPersonMap.umap",
+				"D:/UnrealProjects/AbilitiesGame/AbilitiesGame/Content/AbilitiesGame/Characters/BP_AbilitiesCharacter.uasset"
 			]
 		}
 	]

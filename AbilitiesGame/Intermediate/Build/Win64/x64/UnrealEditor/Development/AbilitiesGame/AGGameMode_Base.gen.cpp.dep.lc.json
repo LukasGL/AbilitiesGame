@@ -1,0 +1,19 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "d:\\unrealprojects\\abilitiesgame\\abilitiesgame\\intermediate\\build\\win64\\unrealeditor\\inc\\abilitiesgame\\uht\\aggamemode_base.gen.cpp",
+        "ProvidedModule": "",
+        "PCH": "d:\\unrealprojects\\abilitiesgame\\abilitiesgame\\intermediate\\build\\win64\\x64\\abilitiesgameeditor\\development\\engine\\sharedpch.engine.cpp20.h.pch",
+        "Includes": [
+            "d:\\unrealprojects\\abilitiesgame\\abilitiesgame\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\abilitiesgame\\definitions.abilitiesgame.h",
+            "d:\\unrealprojects\\abilitiesgame\\abilitiesgame\\source\\abilitiesgame\\core\\aggamemode_base.h",
+            "c:\\ue\\ue_5.3\\engine\\source\\runtime\\engine\\classes\\gameframework\\gamemodebase.h",
+            "c:\\ue\\ue_5.3\\engine\\source\\runtime\\engine\\classes\\engine\\serverstatreplicator.h",
+            "c:\\ue\\ue_5.3\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\serverstatreplicator.generated.h",
+            "c:\\ue\\ue_5.3\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\gamemodebase.generated.h",
+            "d:\\unrealprojects\\abilitiesgame\\abilitiesgame\\intermediate\\build\\win64\\unrealeditor\\inc\\abilitiesgame\\uht\\aggamemode_base.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

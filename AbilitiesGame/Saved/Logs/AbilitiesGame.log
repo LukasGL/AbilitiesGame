@@ -1651,3 +1651,645 @@ LogInit: Object subsystem initialized
 [2025.11.04-12.57.08:478][648]Display: Reload/Re-instancing Complete: No object changes detected
 [2025.11.04-12.57.08:478][648]LogLiveCoding: Error: Live coding failed, please see Live console for more information
 [2025.11.04-12.57.12:446][659]LogAudioMixer: Display: Audio Buffer Underrun (starvation) detected. InstanceID=1
+[2025.11.04-12.57.25:261][786]LogLiveCoding: Display: Starting Live Coding compile.
+[2025.11.04-12.57.30:125][ 79]LogLiveCoding: Display:    Creating library D:\UnrealProjects\AbilitiesGame\AbilitiesGame\Binaries\Win64\UnrealEditor-AbilitiesGame.patch_0.lib and object D:\UnrealProjects\AbilitiesGame\AbilitiesGame\Binaries\Win64\UnrealEditor-AbilitiesGame.patch_0.exp
+[2025.11.04-12.57.30:282][ 82]LogClass: UPackage /Script/AbilitiesGame Reload.
+[2025.11.04-12.57.30:283][ 82]LogClass: Could not find existing class AGGameMode_Base in package /Script/AbilitiesGame for reload, assuming new or modified class
+[2025.11.04-12.57.30:463][ 82]LogStats: FPlatformStackWalk::StackWalkAndDump -  0.011 s
+[2025.11.04-12.57.30:464][ 82]LogOutputDevice: Error: === Handled ensure: ===
+[2025.11.04-12.57.30:464][ 82]LogOutputDevice: Error: 
+[2025.11.04-12.57.30:464][ 82]LogOutputDevice: Error: Ensure condition failed: LocalState.GetWriterThreadId() == CurrentThreadId  [File:D:\build\++UE5\Sync\Engine\Source\Runtime\Core\Public\Misc\MTAccessDetector.h] [Line: 589] 
+[2025.11.04-12.57.30:464][ 82]LogOutputDevice: Error: Data race detected: acquiring write access on thread 17320 concurrently with 1 writers on thread 6276:
+[2025.11.04-12.57.30:464][ 82]LogOutputDevice: Error: Current thread 17320 callstack:
+[2025.11.04-12.57.30:464][ 82]LogOutputDevice: Error: [Callstack] 0x000001b17deca8e1 UnrealEditor-USDStage.dll!UnknownFunction []
+[2025.11.04-12.57.30:464][ 82]LogOutputDevice: Error: [Callstack] 0x000001b17df2c86c UnrealEditor-USDStage.dll!UnknownFunction []
+[2025.11.04-12.57.30:464][ 82]LogOutputDevice: Error: [Callstack] 0x000001b17de85ca0 UnrealEditor-USDStage.dll!UnknownFunction []
+[2025.11.04-12.57.30:464][ 82]LogOutputDevice: Error: [Callstack] 0x000001b17de64ee4 UnrealEditor-USDStage.dll!UnknownFunction []
+[2025.11.04-12.57.30:464][ 82]LogOutputDevice: Error: [Callstack] 0x000001b17de8573f UnrealEditor-USDStage.dll!UnknownFunction []
+[2025.11.04-12.57.30:464][ 82]LogOutputDevice: Error: [Callstack] 0x000001b17deffc7b UnrealEditor-USDStage.dll!UnknownFunction []
+[2025.11.04-12.57.30:464][ 82]LogOutputDevice: Error: [Callstack] 0x00007ffc0f702158 UnrealEditor-UnrealEd.dll!UnknownFunction []
+[2025.11.04-12.57.30:464][ 82]LogOutputDevice: Error: [Callstack] 0x00007ffc0f7023e0 UnrealEditor-UnrealEd.dll!UnknownFunction []
+[2025.11.04-12.57.30:464][ 82]LogOutputDevice: Error: [Callstack] 0x00007ffc0f70219e UnrealEditor-UnrealEd.dll!UnknownFunction []
+[2025.11.04-12.57.30:464][ 82]LogOutputDevice: Error: [Callstack] 0x00007ffc239df568 UnrealEditor-Core.dll!UnknownFunction []
+[2025.11.04-12.57.30:464][ 82]LogOutputDevice: Error: [Callstack] 0x00007ffc23e14e32 UnrealEditor-Core.dll!UnknownFunction []
+[2025.11.04-12.57.30:464][ 82]LogOutputDevice: Error: [Callstack] 0x00007ffc23e08667 UnrealEditor-Core.dll!UnknownFunction []
+[2025.11.04-12.57.30:464][ 82]LogOutputDevice: Error: [Callstack] 0x00007ffcd2747374 KERNEL32.DLL!UnknownFunction []
+[2025.11.04-12.57.30:464][ 82]LogOutputDevice: Error: [Callstack] 0x00007ffcd2afcc91 ntdll.dll!UnknownFunction []
+[2025.11.04-12.57.30:464][ 82]LogOutputDevice: Error: 
+[2025.11.04-12.57.30:464][ 82]LogOutputDevice: Error: Writer thread 6276 callstack:
+[2025.11.04-12.57.30:464][ 82]LogOutputDevice: Error: [Callstack] 0x00007ffcd2b4d624 ntdll.dll!UnknownFunction []
+[2025.11.04-12.57.30:464][ 82]LogOutputDevice: Error: [Callstack] 0x00007ffcd015b6ae KERNELBASE.dll!UnknownFunction []
+[2025.11.04-12.57.30:464][ 82]LogOutputDevice: Error: [Callstack] 0x00007ffc23e7258e UnrealEditor-Core.dll!UnknownFunction []
+[2025.11.04-12.57.30:464][ 82]LogOutputDevice: Error: [Callstack] 0x00007ffc239df4e7 UnrealEditor-Core.dll!UnknownFunction []
+[2025.11.04-12.57.30:464][ 82]LogOutputDevice: Error: [Callstack] 0x00007ffc23e14e32 UnrealEditor-Core.dll!UnknownFunction []
+[2025.11.04-12.57.30:464][ 82]LogOutputDevice: Error: [Callstack] 0x00007ffc23e08667 UnrealEditor-Core.dll!UnknownFunction []
+[2025.11.04-12.57.30:464][ 82]LogOutputDevice: Error: [Callstack] 0x00007ffcd2747374 KERNEL32.DLL!UnknownFunction []
+[2025.11.04-12.57.30:464][ 82]LogOutputDevice: Error: 
+[2025.11.04-12.57.30:464][ 82]LogOutputDevice: Error: Stack: 
+[2025.11.04-12.57.30:464][ 82]LogOutputDevice: Error: [Callstack] 0x000001b17de85ca0 UnrealEditor-USDStage.dll!UnknownFunction []
+[2025.11.04-12.57.30:464][ 82]LogOutputDevice: Error: [Callstack] 0x000001b17de64ee4 UnrealEditor-USDStage.dll!UnknownFunction []
+[2025.11.04-12.57.30:464][ 82]LogOutputDevice: Error: [Callstack] 0x000001b17de8573f UnrealEditor-USDStage.dll!UnknownFunction []
+[2025.11.04-12.57.30:464][ 82]LogOutputDevice: Error: [Callstack] 0x000001b17deffc7b UnrealEditor-USDStage.dll!UnknownFunction []
+[2025.11.04-12.57.30:464][ 82]LogOutputDevice: Error: [Callstack] 0x00007ffc0f702158 UnrealEditor-UnrealEd.dll!UnknownFunction []
+[2025.11.04-12.57.30:464][ 82]LogOutputDevice: Error: [Callstack] 0x00007ffc0f7023e0 UnrealEditor-UnrealEd.dll!UnknownFunction []
+[2025.11.04-12.57.30:464][ 82]LogOutputDevice: Error: [Callstack] 0x00007ffc0f70219e UnrealEditor-UnrealEd.dll!UnknownFunction []
+[2025.11.04-12.57.30:464][ 82]LogOutputDevice: Error: [Callstack] 0x00007ffc239df568 UnrealEditor-Core.dll!UnknownFunction []
+[2025.11.04-12.57.30:464][ 82]LogOutputDevice: Error: [Callstack] 0x00007ffc23e14e32 UnrealEditor-Core.dll!UnknownFunction []
+[2025.11.04-12.57.30:464][ 82]LogOutputDevice: Error: [Callstack] 0x00007ffc23e08667 UnrealEditor-Core.dll!UnknownFunction []
+[2025.11.04-12.57.30:464][ 82]LogOutputDevice: Error: [Callstack] 0x00007ffcd2747374 KERNEL32.DLL!UnknownFunction []
+[2025.11.04-12.57.30:464][ 82]LogOutputDevice: Error: [Callstack] 0x00007ffcd2afcc91 ntdll.dll!UnknownFunction []
+[2025.11.04-12.57.30:464][ 82]LogOutputDevice: Error: 
+[2025.11.04-12.57.30:468][ 82]LogStats:                SubmitErrorReport -  0.000 s
+[2025.11.04-12.57.33:754][ 82]LogStats:                    SendNewReport -  3.286 s
+[2025.11.04-12.57.33:754][ 82]LogStats:             FDebug::EnsureFailed -  3.302 s
+[2025.11.04-12.57.33:797][ 82]LogStats: FPlatformStackWalk::StackWalkAndDump -  0.012 s
+[2025.11.04-12.57.33:797][ 82]LogOutputDevice: Error: === Handled ensure: ===
+[2025.11.04-12.57.33:797][ 82]LogOutputDevice: Error: 
+[2025.11.04-12.57.33:797][ 82]LogOutputDevice: Error: Ensure condition failed: LocalState == PrevState  [File:D:\build\++UE5\Sync\Engine\Source\Runtime\Core\Public\Misc\MTAccessDetector.h] [Line: 602] 
+[2025.11.04-12.57.33:797][ 82]LogOutputDevice: Error: Data race detected: other thread(s) activity during acquiring write access on thread 17320: 0 -> 0 readers, 1 -> 0 writers on thread 6276 -> 4294967295:
+[2025.11.04-12.57.33:797][ 82]LogOutputDevice: Error: Current thread 17320 callstack:
+[2025.11.04-12.57.33:797][ 82]LogOutputDevice: Error: [Callstack] 0x000001b17deca8e1 UnrealEditor-USDStage.dll!UnknownFunction []
+[2025.11.04-12.57.33:797][ 82]LogOutputDevice: Error: [Callstack] 0x000001b17df2c9ea UnrealEditor-USDStage.dll!UnknownFunction []
+[2025.11.04-12.57.33:797][ 82]LogOutputDevice: Error: [Callstack] 0x000001b17de85cfb UnrealEditor-USDStage.dll!UnknownFunction []
+[2025.11.04-12.57.33:797][ 82]LogOutputDevice: Error: [Callstack] 0x000001b17de64ee4 UnrealEditor-USDStage.dll!UnknownFunction []
+[2025.11.04-12.57.33:797][ 82]LogOutputDevice: Error: [Callstack] 0x000001b17de8573f UnrealEditor-USDStage.dll!UnknownFunction []
+[2025.11.04-12.57.33:797][ 82]LogOutputDevice: Error: [Callstack] 0x000001b17deffc7b UnrealEditor-USDStage.dll!UnknownFunction []
+[2025.11.04-12.57.33:797][ 82]LogOutputDevice: Error: [Callstack] 0x00007ffc0f702158 UnrealEditor-UnrealEd.dll!UnknownFunction []
+[2025.11.04-12.57.33:797][ 82]LogOutputDevice: Error: [Callstack] 0x00007ffc0f7023e0 UnrealEditor-UnrealEd.dll!UnknownFunction []
+[2025.11.04-12.57.33:797][ 82]LogOutputDevice: Error: [Callstack] 0x00007ffc0f70219e UnrealEditor-UnrealEd.dll!UnknownFunction []
+[2025.11.04-12.57.33:797][ 82]LogOutputDevice: Error: [Callstack] 0x00007ffc239df568 UnrealEditor-Core.dll!UnknownFunction []
+[2025.11.04-12.57.33:797][ 82]LogOutputDevice: Error: [Callstack] 0x00007ffc23e14e32 UnrealEditor-Core.dll!UnknownFunction []
+[2025.11.04-12.57.33:797][ 82]LogOutputDevice: Error: [Callstack] 0x00007ffc23e08667 UnrealEditor-Core.dll!UnknownFunction []
+[2025.11.04-12.57.33:797][ 82]LogOutputDevice: Error: [Callstack] 0x00007ffcd2747374 KERNEL32.DLL!UnknownFunction []
+[2025.11.04-12.57.33:797][ 82]LogOutputDevice: Error: [Callstack] 0x00007ffcd2afcc91 ntdll.dll!UnknownFunction []
+[2025.11.04-12.57.33:797][ 82]LogOutputDevice: Error: 
+[2025.11.04-12.57.33:797][ 82]LogOutputDevice: Error: Writer thread 4294967295 callstack:
+[2025.11.04-12.57.33:797][ 82]LogOutputDevice: Error: [none]
+[2025.11.04-12.57.33:797][ 82]LogOutputDevice: Error: Stack: 
+[2025.11.04-12.57.33:797][ 82]LogOutputDevice: Error: [Callstack] 0x000001b17de85cfb UnrealEditor-USDStage.dll!UnknownFunction []
+[2025.11.04-12.57.33:797][ 82]LogOutputDevice: Error: [Callstack] 0x000001b17de64ee4 UnrealEditor-USDStage.dll!UnknownFunction []
+[2025.11.04-12.57.33:797][ 82]LogOutputDevice: Error: [Callstack] 0x000001b17de8573f UnrealEditor-USDStage.dll!UnknownFunction []
+[2025.11.04-12.57.33:797][ 82]LogOutputDevice: Error: [Callstack] 0x000001b17deffc7b UnrealEditor-USDStage.dll!UnknownFunction []
+[2025.11.04-12.57.33:797][ 82]LogOutputDevice: Error: [Callstack] 0x00007ffc0f702158 UnrealEditor-UnrealEd.dll!UnknownFunction []
+[2025.11.04-12.57.33:797][ 82]LogOutputDevice: Error: [Callstack] 0x00007ffc0f7023e0 UnrealEditor-UnrealEd.dll!UnknownFunction []
+[2025.11.04-12.57.33:797][ 82]LogOutputDevice: Error: [Callstack] 0x00007ffc0f70219e UnrealEditor-UnrealEd.dll!UnknownFunction []
+[2025.11.04-12.57.33:797][ 82]LogOutputDevice: Error: [Callstack] 0x00007ffc239df568 UnrealEditor-Core.dll!UnknownFunction []
+[2025.11.04-12.57.33:797][ 82]LogOutputDevice: Error: [Callstack] 0x00007ffc23e14e32 UnrealEditor-Core.dll!UnknownFunction []
+[2025.11.04-12.57.33:797][ 82]LogOutputDevice: Error: [Callstack] 0x00007ffc23e08667 UnrealEditor-Core.dll!UnknownFunction []
+[2025.11.04-12.57.33:797][ 82]LogOutputDevice: Error: [Callstack] 0x00007ffcd2747374 KERNEL32.DLL!UnknownFunction []
+[2025.11.04-12.57.33:797][ 82]LogOutputDevice: Error: [Callstack] 0x00007ffcd2afcc91 ntdll.dll!UnknownFunction []
+[2025.11.04-12.57.33:797][ 82]LogOutputDevice: Error: 
+[2025.11.04-12.57.33:798][ 82]LogStats:                SubmitErrorReport -  0.000 s
+[2025.11.04-12.57.39:302][ 82]LogStats:                    SendNewReport -  5.504 s
+[2025.11.04-12.57.39:302][ 82]LogStats:             FDebug::EnsureFailed -  5.518 s
+[2025.11.04-12.57.39:359][ 82]LogUObjectHash: Compacting FUObjectHashTables data took   0.71ms
+[2025.11.04-12.57.39:528][ 83]LogAutomationController: Ignoring very large delta of 9.36 seconds in calls to FAutomationControllerManager::Tick() and not penalizing unresponsive tests
+[2025.11.04-12.57.39:555][ 83]Display: Reload/Re-instancing Complete: 1 package changed, 1 class new, 2 classes unchanged
+[2025.11.04-12.57.39:555][ 83]LogLiveCoding: Warning: Live coding succeeded, data type changes may cause packaging to fail if assets reference the new or updated data types
+[2025.11.04-12.57.58:914][215]Running C:/UE/UE_5.3/Engine/Build/BatchFiles/Build.bat  -projectfiles -project="D:/UnrealProjects/AbilitiesGame/AbilitiesGame/AbilitiesGame.uproject" -game -rocket -progress
+[2025.11.04-12.57.59:018][215]Using bundled DotNet SDK version: 6.0.302
+[2025.11.04-12.57.59:018][215]Running UnrealBuildTool: dotnet "..\..\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" -projectfiles -project="D:/UnrealProjects/AbilitiesGame/AbilitiesGame/AbilitiesGame.uproject" -game -rocket -progress
+[2025.11.04-12.57.59:521][215]Log file: C:\Users\Lukas\AppData\Local\UnrealBuildTool\Log_GPF.txt
+[2025.11.04-12.57.59:923][215]
+[2025.11.04-12.57.59:923][215]Generating VisualStudio project files:
+[2025.11.04-12.58.00:024][215]Discovering modules, targets and source code for project...
+[2025.11.04-12.58.01:332][215]Binding IntelliSense data...
+[2025.11.04-12.58.05:564][215]Binding IntelliSense data... 100%
+[2025.11.04-12.58.05:565][215]Creating common properties file...
+[2025.11.04-12.58.05:565][215]Creating common properties file... 0%
+[2025.11.04-12.58.05:565][215]Writing project files...
+[2025.11.04-12.58.06:875][215]Writing project files... 100%
+[2025.11.04-12.58.06:875][215]
+[2025.11.04-12.58.06:876][215]Generating QueryTargets data for editor...
+[2025.11.04-12.58.07:084][215]LogLiveCoding: Display: Starting Live Coding compile.
+[2025.11.04-12.58.07:126][215]LogSlate: Window 'Add C++ Class' being destroyed
+[2025.11.04-12.58.07:194][216]LogAutomationController: Ignoring very large delta of 8.38 seconds in calls to FAutomationControllerManager::Tick() and not penalizing unresponsive tests
+[2025.11.04-12.58.14:427][238]LogAudioMixer: Display: Audio Buffer Underrun (starvation) detected. InstanceID=1
+[2025.11.04-12.58.21:949][260]LogLiveCoding: Display:    Creating library D:\UnrealProjects\AbilitiesGame\AbilitiesGame\Binaries\Win64\UnrealEditor-AbilitiesGame.patch_1.lib and object D:\UnrealProjects\AbilitiesGame\AbilitiesGame\Binaries\Win64\UnrealEditor-AbilitiesGame.patch_1.exp
+[2025.11.04-12.58.22:388][262]LogClass: UPackage /Script/AbilitiesGame Reload.
+[2025.11.04-12.58.22:388][262]LogClass: Could not find existing class AGAbilitiesCharacter in package /Script/AbilitiesGame for reload, assuming new or modified class
+[2025.11.04-12.58.22:433][262]LogUObjectHash: Compacting FUObjectHashTables data took   0.53ms
+[2025.11.04-12.58.22:658][263]Display: Reload/Re-instancing Complete: 1 package changed, 1 class new
+[2025.11.04-12.58.22:659][263]LogLiveCoding: Warning: Live coding succeeded, data type changes may cause packaging to fail if assets reference the new or updated data types
+[2025.11.04-12.58.30:470][694]LogContentBrowser: Deferred new asset folder creation: NewFolder
+[2025.11.04-12.58.30:493][694]LogContentBrowser: Creating deferred item: NewFolder
+[2025.11.04-12.58.30:501][695]LogContentBrowser: Renaming the item being created (Deferred Item: NewFolder).
+[2025.11.04-12.58.34:779][952]LogContentBrowser: Attempting asset rename: NewFolder -> AbilitiesGame
+[2025.11.04-12.58.34:780][952]LogContentBrowser: End creating deferred item NewFolder
+[2025.11.04-12.58.37:899][122]LogContentBrowser: Deferred new asset folder creation: NewFolder
+[2025.11.04-12.58.37:926][122]LogContentBrowser: Creating deferred item: NewFolder
+[2025.11.04-12.58.37:945][124]LogContentBrowser: Renaming the item being created (Deferred Item: NewFolder).
+[2025.11.04-12.58.39:180][198]LogContentBrowser: Attempting asset rename: NewFolder -> Core
+[2025.11.04-12.58.39:180][198]LogContentBrowser: End creating deferred item NewFolder
+[2025.11.04-12.58.49:681][394]LogSlate: Window 'Pick Parent Class' being destroyed
+[2025.11.04-12.58.49:702][394]LogContentBrowser: Deferred new asset file creation: NewBlueprint
+[2025.11.04-12.58.49:707][394]LogContentBrowser: Creating deferred item: NewBlueprint
+[2025.11.04-12.58.49:719][395]LogAutomationController: Ignoring very large delta of 7.17 seconds in calls to FAutomationControllerManager::Tick() and not penalizing unresponsive tests
+[2025.11.04-12.58.49:734][396]LogContentBrowser: Renaming the item being created (Deferred Item: NewBlueprint).
+[2025.11.04-12.59.02:964][176]LogContentBrowser: Attempting asset rename: NewBlueprint -> GM_AbilitiesGame
+[2025.11.04-12.59.03:010][176]LogContentBrowser: End creating deferred item NewBlueprint
+[2025.11.04-12.59.04:252][253]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.11.04-12.59.04:338][253]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/AbilitiesGame/Core/GM_AbilitiesGame" FILE="D:/UnrealProjects/AbilitiesGame/AbilitiesGame/Content/AbilitiesGame/Core/GM_AbilitiesGame.uasset" SILENT=true
+[2025.11.04-12.59.04:339][253]LogWorldPartition: Can't find class descriptor '/Game/AbilitiesGame/Core/GM_AbilitiesGame.GM_AbilitiesGame_C' for saving '/Game/AbilitiesGame/Core/GM_AbilitiesGame.GM_AbilitiesGame_C'
+[2025.11.04-12.59.04:339][253]LogWorldPartition: Can't find class descriptor '/Game/AbilitiesGame/Core/GM_AbilitiesGame.GM_AbilitiesGame_C' for saving '/Game/AbilitiesGame/Core/GM_AbilitiesGame.GM_AbilitiesGame_C'
+[2025.11.04-12.59.04:340][253]LogSavePackage: Moving output files for package: /Game/AbilitiesGame/Core/GM_AbilitiesGame
+[2025.11.04-12.59.04:340][253]LogSavePackage: Moving 'D:/UnrealProjects/AbilitiesGame/AbilitiesGame/Saved/GM_AbilitiesGame41989D884DB53AE5BBF1D3BAB671C438.tmp' to 'D:/UnrealProjects/AbilitiesGame/AbilitiesGame/Content/AbilitiesGame/Core/GM_AbilitiesGame.uasset'
+[2025.11.04-12.59.04:362][253]LogFileHelpers: InternalPromptForCheckoutAndSave took 109 ms (total: 636 ms)
+[2025.11.04-12.59.04:363][253]AssetCheck: New page: Asset Save: GM_AbilitiesGame
+[2025.11.04-12.59.04:363][253]LogContentValidation: Display: Validating /Script/Engine.Blueprint /Game/AbilitiesGame/Core/GM_AbilitiesGame.GM_AbilitiesGame
+[2025.11.04-12.59.12:982][441]LogSlate: Window 'Pick Parent Class' being destroyed
+[2025.11.04-12.59.13:007][442]LogAutomationController: Ignoring very large delta of 5.26 seconds in calls to FAutomationControllerManager::Tick() and not penalizing unresponsive tests
+[2025.11.04-12.59.45:727][383]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 351.704773
+[2025.11.04-12.59.45:910][394]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.11.04-12.59.45:910][394]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 351.871063, Update Interval: 358.888519
+[2025.11.04-13.00.01:981][354]Running C:/UE/UE_5.3/Engine/Build/BatchFiles/Build.bat  -projectfiles -project="D:/UnrealProjects/AbilitiesGame/AbilitiesGame/AbilitiesGame.uproject" -game -rocket -progress
+[2025.11.04-13.00.02:085][354]Using bundled DotNet SDK version: 6.0.302
+[2025.11.04-13.00.02:085][354]Running UnrealBuildTool: dotnet "..\..\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" -projectfiles -project="D:/UnrealProjects/AbilitiesGame/AbilitiesGame/AbilitiesGame.uproject" -game -rocket -progress
+[2025.11.04-13.00.02:387][354]Log file: C:\Users\Lukas\AppData\Local\UnrealBuildTool\Log_GPF.txt
+[2025.11.04-13.00.02:789][354]
+[2025.11.04-13.00.02:789][354]Generating VisualStudio project files:
+[2025.11.04-13.00.02:789][354]Discovering modules, targets and source code for project...
+[2025.11.04-13.00.03:797][354]Binding IntelliSense data...
+[2025.11.04-13.00.06:819][354]Binding IntelliSense data... 100%
+[2025.11.04-13.00.06:920][354]Creating common properties file...
+[2025.11.04-13.00.06:920][354]Creating common properties file... 0%
+[2025.11.04-13.00.06:920][354]Writing project files...
+[2025.11.04-13.00.07:928][354]Writing project files... 100%
+[2025.11.04-13.00.07:929][354]
+[2025.11.04-13.00.07:929][354]Generating QueryTargets data for editor...
+[2025.11.04-13.00.08:140][354]LogLiveCoding: Display: Starting Live Coding compile.
+[2025.11.04-13.00.08:169][354]LogSlate: Window 'Add C++ Class' being destroyed
+[2025.11.04-13.00.08:243][355]LogAutomationController: Ignoring very large delta of 6.35 seconds in calls to FAutomationControllerManager::Tick() and not penalizing unresponsive tests
+[2025.11.04-13.00.16:853][420]LogLiveCoding: Display:    Creating library D:\UnrealProjects\AbilitiesGame\AbilitiesGame\Binaries\Win64\UnrealEditor-AbilitiesGame.patch_2.lib and object D:\UnrealProjects\AbilitiesGame\AbilitiesGame\Binaries\Win64\UnrealEditor-AbilitiesGame.patch_2.exp
+[2025.11.04-13.00.17:241][421]LogClass: UPackage /Script/AbilitiesGame Reload.
+[2025.11.04-13.00.17:241][421]LogClass: Could not find existing class AGPlayerController_Base in package /Script/AbilitiesGame for reload, assuming new or modified class
+[2025.11.04-13.00.17:284][421]LogUObjectHash: Compacting FUObjectHashTables data took   0.49ms
+[2025.11.04-13.00.17:513][422]Display: Reload/Re-instancing Complete: 1 package changed, 1 class new
+[2025.11.04-13.00.17:513][422]LogLiveCoding: Warning: Live coding succeeded, data type changes may cause packaging to fail if assets reference the new or updated data types
+[2025.11.04-13.00.29:562][655]LogSlate: Window 'Pick Parent Class' being destroyed
+[2025.11.04-13.00.29:584][655]LogContentBrowser: Deferred new asset file creation: NewBlueprint
+[2025.11.04-13.00.29:588][655]LogContentBrowser: Creating deferred item: NewBlueprint
+[2025.11.04-13.00.29:591][656]LogAutomationController: Ignoring very large delta of 4.98 seconds in calls to FAutomationControllerManager::Tick() and not penalizing unresponsive tests
+[2025.11.04-13.00.29:598][656]LogContentBrowser: Renaming the item being created (Deferred Item: NewBlueprint).
+[2025.11.04-13.00.59:629][452]LogContentBrowser: Attempting asset rename: NewBlueprint -> PC_Abilities
+[2025.11.04-13.00.59:635][452]LogContentBrowser: End creating deferred item NewBlueprint
+[2025.11.04-13.01.01:165][544]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.11.04-13.01.01:270][544]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/AbilitiesGame/Core/PC_Abilities" FILE="D:/UnrealProjects/AbilitiesGame/AbilitiesGame/Content/AbilitiesGame/Core/PC_Abilities.uasset" SILENT=true
+[2025.11.04-13.01.01:274][544]LogWorldPartition: Can't find class descriptor '/Game/AbilitiesGame/Core/PC_Abilities.PC_Abilities_C' for saving '/Game/AbilitiesGame/Core/PC_Abilities.PC_Abilities_C'
+[2025.11.04-13.01.01:274][544]LogWorldPartition: Can't find class descriptor '/Game/AbilitiesGame/Core/PC_Abilities.PC_Abilities_C' for saving '/Game/AbilitiesGame/Core/PC_Abilities.PC_Abilities_C'
+[2025.11.04-13.01.01:274][544]LogSavePackage: Moving output files for package: /Game/AbilitiesGame/Core/PC_Abilities
+[2025.11.04-13.01.01:275][544]LogSavePackage: Moving 'D:/UnrealProjects/AbilitiesGame/AbilitiesGame/Saved/PC_AbilitiesCBFED4D34A552E5E146034A0ACE7C216.tmp' to 'D:/UnrealProjects/AbilitiesGame/AbilitiesGame/Content/AbilitiesGame/Core/PC_Abilities.uasset'
+[2025.11.04-13.01.01:295][544]LogFileHelpers: InternalPromptForCheckoutAndSave took 129 ms (total: 765 ms)
+[2025.11.04-13.01.01:295][544]AssetCheck: New page: Asset Save: PC_Abilities
+[2025.11.04-13.01.01:295][544]LogContentValidation: Display: Validating /Script/Engine.Blueprint /Game/AbilitiesGame/Core/PC_Abilities.PC_Abilities
+[2025.11.04-13.01.10:944][113]LogOutputDevice: Warning: 
+
+Script Stack (0 frames) :
+
+[2025.11.04-13.01.10:975][113]LogStats: FPlatformStackWalk::StackWalkAndDump -  0.030 s
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: === Handled ensure: ===
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: 
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: Ensure condition failed: LocalState.GetWriterThreadId() == CurrentThreadId  [File:D:\build\++UE5\Sync\Engine\Source\Runtime\Core\Public\Misc\MTAccessDetector.h] [Line: 589] 
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: Data race detected: acquiring write access on thread 17200 concurrently with 1 writers on thread 17320:
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: Current thread 17200 callstack:
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffc0e8e58f1 UnrealEditor-UnrealEd.dll!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffc100b757c UnrealEditor-UnrealEd.dll!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffc0e8e28f0 UnrealEditor-UnrealEd.dll!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffc0f1a1e73 UnrealEditor-UnrealEd.dll!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffc0f18080a UnrealEditor-UnrealEd.dll!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffc0f11ea1f UnrealEditor-UnrealEd.dll!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffc0897f9c9 UnrealEditor-PropertyEditor.dll!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffc08980a1c UnrealEditor-PropertyEditor.dll!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffc089ac2a1 UnrealEditor-PropertyEditor.dll!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffc089ad30e UnrealEditor-PropertyEditor.dll!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffc00debcbb UnrealEditor-DetailCustomizations.dll!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffc00d57fd2 UnrealEditor-DetailCustomizations.dll!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffc08ad4d3f UnrealEditor-PropertyEditor.dll!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffc08a98996 UnrealEditor-PropertyEditor.dll!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffc08a63330 UnrealEditor-PropertyEditor.dll!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffc000db3d6 UnrealEditor-ClassViewer.dll!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffc00141f44 UnrealEditor-ClassViewer.dll!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffc00126a22 UnrealEditor-ClassViewer.dll!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffc000dbb1a UnrealEditor-ClassViewer.dll!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffc00155c60 UnrealEditor-ClassViewer.dll!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffc0014ada2 UnrealEditor-ClassViewer.dll!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffc10f73b5a UnrealEditor-Slate.dll!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffc10fde365 UnrealEditor-Slate.dll!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffc10fcb562 UnrealEditor-Slate.dll!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffc10fbe2fa UnrealEditor-Slate.dll!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffc60327dc6 UnrealEditor-ApplicationCore.dll!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffc6030b83f UnrealEditor-ApplicationCore.dll!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffc6032ab29 UnrealEditor-ApplicationCore.dll!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffc603032e3 UnrealEditor-ApplicationCore.dll!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffcd1dcef5c USER32.dll!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffcd1dce684 USER32.dll!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffc6032c226 UnrealEditor-ApplicationCore.dll!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ff752c476f2 UnrealEditor.exe!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ff752c6d28c UnrealEditor.exe!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ff752c6d37a UnrealEditor.exe!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ff752c70854 UnrealEditor.exe!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ff752c86984 UnrealEditor.exe!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ff752c89d7a UnrealEditor.exe!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffcd2747374 KERNEL32.DLL!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffcd2afcc91 ntdll.dll!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: 
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: Writer thread 17320 callstack:
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffcd2b4d624 ntdll.dll!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffcd015b6ae KERNELBASE.dll!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffc23e7258e UnrealEditor-Core.dll!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffc239df4e7 UnrealEditor-Core.dll!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffc23e14e32 UnrealEditor-Core.dll!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffc23e08667 UnrealEditor-Core.dll!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffcd2747374 KERNEL32.DLL!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: 
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: Stack: 
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffc0e8e28f0 UnrealEditor-UnrealEd.dll!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffc0f1a1e73 UnrealEditor-UnrealEd.dll!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffc0f18080a UnrealEditor-UnrealEd.dll!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffc0f11ea1f UnrealEditor-UnrealEd.dll!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffc0897f9c9 UnrealEditor-PropertyEditor.dll!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffc08980a1c UnrealEditor-PropertyEditor.dll!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffc089ac2a1 UnrealEditor-PropertyEditor.dll!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffc089ad30e UnrealEditor-PropertyEditor.dll!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffc00debcbb UnrealEditor-DetailCustomizations.dll!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffc00d57fd2 UnrealEditor-DetailCustomizations.dll!UnknownFunction []
+[2025.11.04-13.01.10:975][113]LogOutputDevice: Error: [Callstack] 0x00007ffc08ad4d3f UnrealEditor-PropertyEditor.dll!UnknownFunction []
+[2025.11.04-13.01.10:976][113]LogOutputDevice: Error: [Callstack] 0x00007ffc08a98996 UnrealEditor-PropertyEditor.dll!UnknownFunction []
+[2025.11.04-13.01.10:976][113]LogOutputDevice: Error: [Callstack] 0x00007ffc08a63330 UnrealEditor-PropertyEditor.dll!UnknownFunction []
+[2025.11.04-13.01.10:976][113]LogOutputDevice: Error: [Callstack] 0x00007ffc000db3d6 UnrealEditor-ClassViewer.dll!UnknownFunction []
+[2025.11.04-13.01.10:976][113]LogOutputDevice: Error: [Callstack] 0x00007ffc00141f44 UnrealEditor-ClassViewer.dll!UnknownFunction []
+[2025.11.04-13.01.10:976][113]LogOutputDevice: Error: [Callstack] 0x00007ffc00126a22 UnrealEditor-ClassViewer.dll!UnknownFunction []
+[2025.11.04-13.01.10:976][113]LogOutputDevice: Error: [Callstack] 0x00007ffc000dbb1a UnrealEditor-ClassViewer.dll!UnknownFunction []
+[2025.11.04-13.01.10:976][113]LogOutputDevice: Error: [Callstack] 0x00007ffc00155c60 UnrealEditor-ClassViewer.dll!UnknownFunction []
+[2025.11.04-13.01.10:976][113]LogOutputDevice: Error: [Callstack] 0x00007ffc0014ada2 UnrealEditor-ClassViewer.dll!UnknownFunction []
+[2025.11.04-13.01.10:976][113]LogOutputDevice: Error: [Callstack] 0x00007ffc10f73b5a UnrealEditor-Slate.dll!UnknownFunction []
+[2025.11.04-13.01.10:976][113]LogOutputDevice: Error: [Callstack] 0x00007ffc10fde365 UnrealEditor-Slate.dll!UnknownFunction []
+[2025.11.04-13.01.10:976][113]LogOutputDevice: Error: [Callstack] 0x00007ffc10fcb562 UnrealEditor-Slate.dll!UnknownFunction []
+[2025.11.04-13.01.10:976][113]LogOutputDevice: Error: [Callstack] 0x00007ffc10fbe2fa UnrealEditor-Slate.dll!UnknownFunction []
+[2025.11.04-13.01.10:976][113]LogOutputDevice: Error: [Callstack] 0x00007ffc60327dc6 UnrealEditor-ApplicationCore.dll!UnknownFunction []
+[2025.11.04-13.01.10:976][113]LogOutputDevice: Error: [Callstack] 0x00007ffc6030b83f UnrealEditor-ApplicationCore.dll!UnknownFunction []
+[2025.11.04-13.01.10:976][113]LogOutputDevice: Error: [Callstack] 0x00007ffc6032ab29 UnrealEditor-ApplicationCore.dll!UnknownFunction []
+[2025.11.04-13.01.10:976][113]LogOutputDevice: Error: [Callstack] 0x00007ffc603032e3 UnrealEditor-ApplicationCore.dll!UnknownFunction []
+[2025.11.04-13.01.10:976][113]LogOutputDevice: Error: [Callstack] 0x00007ffcd1dcef5c USER32.dll!UnknownFunction []
+[2025.11.04-13.01.10:976][113]LogOutputDevice: Error: [Callstack] 0x00007ffcd1dce684 USER32.dll!UnknownFunction []
+[2025.11.04-13.01.10:976][113]LogOutputDevice: Error: [Callstack] 0x00007ffc6032c226 UnrealEditor-ApplicationCore.dll!UnknownFunction []
+[2025.11.04-13.01.10:976][113]LogOutputDevice: Error: [Callstack] 0x00007ff752c476f2 UnrealEditor.exe!UnknownFunction []
+[2025.11.04-13.01.10:976][113]LogOutputDevice: Error: [Callstack] 0x00007ff752c6d28c UnrealEditor.exe!UnknownFunction []
+[2025.11.04-13.01.10:976][113]LogOutputDevice: Error: [Callstack] 0x00007ff752c6d37a UnrealEditor.exe!UnknownFunction []
+[2025.11.04-13.01.10:976][113]LogOutputDevice: Error: [Callstack] 0x00007ff752c70854 UnrealEditor.exe!UnknownFunction []
+[2025.11.04-13.01.10:976][113]LogOutputDevice: Error: [Callstack] 0x00007ff752c86984 UnrealEditor.exe!UnknownFunction []
+[2025.11.04-13.01.10:976][113]LogOutputDevice: Error: [Callstack] 0x00007ff752c89d7a UnrealEditor.exe!UnknownFunction []
+[2025.11.04-13.01.10:976][113]LogOutputDevice: Error: [Callstack] 0x00007ffcd2747374 KERNEL32.DLL!UnknownFunction []
+[2025.11.04-13.01.10:976][113]LogOutputDevice: Error: [Callstack] 0x00007ffcd2afcc91 ntdll.dll!UnknownFunction []
+[2025.11.04-13.01.10:976][113]LogOutputDevice: Error: 
+[2025.11.04-13.01.10:981][113]LogStats:                SubmitErrorReport -  0.000 s
+[2025.11.04-13.01.12:001][113]LogStats:                    SendNewReport -  1.020 s
+[2025.11.04-13.01.12:001][113]LogStats:             FDebug::EnsureFailed -  1.057 s
+[2025.11.04-13.01.12:023][113]LogUObjectGlobals: Warning: Failed to find object 'Class /Script/PCG.PCGSettings'
+[2025.11.04-13.01.13:195][176]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/AbilitiesGame/Core/GM_AbilitiesGame.GM_AbilitiesGame
+[2025.11.04-13.01.13:200][176]LogWorldSubsystemInput: UEnhancedInputDeveloperSettings::bEnableWorldSubsystem is false, the world subsystem will not be created!
+[2025.11.04-13.01.13:200][176]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2025.11.04-13.01.13:230][176]LogSlate: Warning: The command 'BlueprintEditorSpawnNodes.AddActorRefAction->CommandInfo' has the same default chord as 'BlueprintEditorSpawnNodes.(Class=/Script/BlueprintGraph.K2Node_Knot Key=R Shift=false Ctrl=false Alt=false)' [R]
+[2025.11.04-13.01.16:015][176]LogSlate: Took 0.007798 seconds to synchronously load lazily loaded font '../../../Engine/Content/Editor/Slate/Fonts/FontAwesome.ttf' (139K)
+[2025.11.04-13.01.16:028][176]LogViewport: Scene viewport resized to 434x22, mode Windowed.
+[2025.11.04-13.01.16:081][177]LogAutomationController: Ignoring very large delta of 2.90 seconds in calls to FAutomationControllerManager::Tick() and not penalizing unresponsive tests
+[2025.11.04-13.01.18:109][253]LogViewport: Scene viewport resized to 432x40, mode Windowed.
+[2025.11.04-13.01.18:210][255]LogViewport: Scene viewport resized to 341x8, mode Windowed.
+[2025.11.04-13.01.18:255][256]LogViewport: Scene viewport resized to 333x5, mode Windowed.
+[2025.11.04-13.01.18:647][277]LogViewport: Scene viewport resized to 813x656, mode Windowed.
+[2025.11.04-13.01.19:029][301]LogSlate: Window 'GM_AbilitiesGame' being destroyed
+[2025.11.04-13.01.28:077][838]BlueprintLog: New page: Compile GM_AbilitiesGame
+[2025.11.04-13.01.28:125][838]LogUObjectHash: Compacting FUObjectHashTables data took   0.99ms
+[2025.11.04-13.01.28:731][874]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.11.04-13.01.28:785][874]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/AbilitiesGame/Core/GM_AbilitiesGame" FILE="D:/UnrealProjects/AbilitiesGame/AbilitiesGame/Content/AbilitiesGame/Core/GM_AbilitiesGame.uasset" SILENT=true
+[2025.11.04-13.01.28:787][874]LogWorldPartition: Can't find class descriptor '/Game/AbilitiesGame/Core/GM_AbilitiesGame.GM_AbilitiesGame_C' for saving '/Game/AbilitiesGame/Core/GM_AbilitiesGame.GM_AbilitiesGame_C'
+[2025.11.04-13.01.28:787][874]LogWorldPartition: Can't find class descriptor '/Game/AbilitiesGame/Core/GM_AbilitiesGame.GM_AbilitiesGame_C' for saving '/Game/AbilitiesGame/Core/GM_AbilitiesGame.GM_AbilitiesGame_C'
+[2025.11.04-13.01.28:787][874]LogSavePackage: Moving output files for package: /Game/AbilitiesGame/Core/GM_AbilitiesGame
+[2025.11.04-13.01.28:787][874]LogSavePackage: Moving 'D:/UnrealProjects/AbilitiesGame/AbilitiesGame/Saved/GM_AbilitiesGame70928C6E4DF32C5410FD4982127C3C7E.tmp' to 'D:/UnrealProjects/AbilitiesGame/AbilitiesGame/Content/AbilitiesGame/Core/GM_AbilitiesGame.uasset'
+[2025.11.04-13.01.28:813][874]LogFileHelpers: InternalPromptForCheckoutAndSave took 81 ms (total: 847 ms)
+[2025.11.04-13.01.28:814][874]AssetCheck: New page: Asset Save: GM_AbilitiesGame
+[2025.11.04-13.01.28:814][874]LogContentValidation: Display: Validating /Script/Engine.Blueprint /Game/AbilitiesGame/Core/GM_AbilitiesGame.GM_AbilitiesGame
+[2025.11.04-13.01.31:713][ 51]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.11.04-13.01.31:841][ 51]LogUObjectHash: Compacting FUObjectHashTables data took   1.00ms
+[2025.11.04-13.01.31:847][ 51]LogSavePackage: Moving output files for package: /Game/ThirdPerson/Maps/ThirdPersonMap
+[2025.11.04-13.01.31:847][ 51]LogSavePackage: Moving 'D:/UnrealProjects/AbilitiesGame/AbilitiesGame/Saved/ThirdPersonMap42DE83CC47FA3A55659EDE8075788C54.tmp' to 'D:/UnrealProjects/AbilitiesGame/AbilitiesGame/Content/ThirdPerson/Maps/ThirdPersonMap.umap'
+[2025.11.04-13.01.31:855][ 51]LogFileHelpers: Saving map 'ThirdPersonMap' took 0.057
+[2025.11.04-13.01.31:863][ 51]LogFileHelpers: InternalPromptForCheckoutAndSave took 149 ms (total: 996 ms)
+[2025.11.04-13.01.31:864][ 51]AssetCheck: New page: Asset Save: ThirdPersonMap
+[2025.11.04-13.01.31:864][ 51]LogContentValidation: Display: Validating /Script/Engine.World /Game/ThirdPerson/Maps/ThirdPersonMap.ThirdPersonMap
+[2025.11.04-13.01.49:293][ 99]LogWorldSubsystemInput: UEnhancedInputDeveloperSettings::bEnableWorldSubsystem is false, the world subsystem will not be created!
+[2025.11.04-13.01.50:030][135]LogShaderCompilers: Display: ================================================
+[2025.11.04-13.01.50:031][135]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2025.11.04-13.01.50:031][135]LogShaderCompilers: Display: Total job queries 167, among them cache hits 0 (0.00%)
+[2025.11.04-13.01.50:031][135]LogShaderCompilers: Display: Tracking 157 distinct input hashes that result in 140 distinct outputs (89.17%)
+[2025.11.04-13.01.50:031][135]LogShaderCompilers: Display: RAM used: 5,25 MiB of 1,60 GiB budget. Usage: 0.32%
+[2025.11.04-13.01.50:031][135]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2025.11.04-13.01.50:031][135]LogShaderCompilers: Display: Shaders Compiled: 157
+[2025.11.04-13.01.50:031][135]LogShaderCompilers: Display: Jobs assigned 159, completed 157 (98.74%)
+[2025.11.04-13.01.50:031][135]LogShaderCompilers: Display: Average time worker was idle: 12.42 s
+[2025.11.04-13.01.50:031][135]LogShaderCompilers: Display: Time job spent in pending queue: average 8.94 s, longest 28.75 s
+[2025.11.04-13.01.50:031][135]LogShaderCompilers: Display: Job execution time: average 5.36 s, max 10.25 s
+[2025.11.04-13.01.50:031][135]LogShaderCompilers: Display: Job life time (pending + execution): average 14.41 s, max 29.77
+[2025.11.04-13.01.50:031][135]LogShaderCompilers: Display: Shader code size: average 51,667 KiB, min 4,359 KiB, max 86,191 KiB
+[2025.11.04-13.01.50:031][135]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 56.47 s
+[2025.11.04-13.01.50:031][135]LogShaderCompilers: Display: Jobs were issued in 77 batches (only local compilation was used), average 2.06 jobs/batch
+[2025.11.04-13.01.50:031][135]LogShaderCompilers: Display: Average processing rate: 2.78 jobs/sec
+[2025.11.04-13.01.50:031][135]LogShaderCompilers: Display: Total thread time: 128,222 s
+[2025.11.04-13.01.50:031][135]LogShaderCompilers: Display: Total thread preprocess time: 6,351 s
+[2025.11.04-13.01.50:031][135]LogShaderCompilers: Display: Percentage time preprocessing: 4.95%
+[2025.11.04-13.01.50:031][135]LogShaderCompilers: Display: Effective parallelization: 2.27 (times faster than compiling all shaders on one thread). Compare with number of workers: 2
+[2025.11.04-13.01.50:031][135]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2025.11.04-13.01.50:031][135]LogShaderCompilers: Display:             TShadowDepthVSVertexShadowDepth_VirtualShadowMap (compiled    2 times, average 2.65 sec, max 4.96 sec, min 0.33 sec)
+[2025.11.04-13.01.50:031][135]LogShaderCompilers: Display:                                                  FVelocityPS (compiled    3 times, average 1.24 sec, max 2.89 sec, min 0.14 sec)
+[2025.11.04-13.01.50:031][135]LogShaderCompilers: Display:                                                  FVelocityVS (compiled    3 times, average 0.94 sec, max 2.24 sec, min 0.26 sec)
+[2025.11.04-13.01.50:031][135]LogShaderCompilers: Display:                                             FDeferredLightPS (compiled   96 times, average 0.91 sec, max 1.46 sec, min 0.81 sec)
+[2025.11.04-13.01.50:031][135]LogShaderCompilers: Display:                                                  FHitProxyVS (compiled    2 times, average 0.68 sec, max 0.73 sec, min 0.64 sec)
+[2025.11.04-13.01.50:031][135]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2025.11.04-13.01.50:031][135]LogShaderCompilers: Display:                                             FDeferredLightPS - 67.89% of total time (compiled   96 times, average 0.91 sec, max 1.46 sec, min 0.81 sec)
+[2025.11.04-13.01.50:031][135]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy - 7.07% of total time (compiled   14 times, average 0.65 sec, max 1.14 sec, min 0.28 sec)
+[2025.11.04-13.01.50:031][135]LogShaderCompilers: Display:                                 TBasePassVSFNoLightMapPolicy - 5.71% of total time (compiled   14 times, average 0.52 sec, max 1.04 sec, min 0.24 sec)
+[2025.11.04-13.01.50:031][135]LogShaderCompilers: Display:                                                 FLumenCardVS - 4.69% of total time (compiled   10 times, average 0.60 sec, max 2.32 sec, min 0.21 sec)
+[2025.11.04-13.01.50:031][135]LogShaderCompilers: Display:             TShadowDepthVSVertexShadowDepth_VirtualShadowMap - 4.13% of total time (compiled    2 times, average 2.65 sec, max 4.96 sec, min 0.33 sec)
+[2025.11.04-13.01.50:031][135]LogShaderCompilers: Display: ================================================
+[2025.11.04-13.01.56:516][523]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.BP_ThirdPersonCharacter
+[2025.11.04-13.01.56:517][523]LogWorldSubsystemInput: UEnhancedInputDeveloperSettings::bEnableWorldSubsystem is false, the world subsystem will not be created!
+[2025.11.04-13.01.56:517][523]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2025.11.04-13.01.58:954][588]LogWorldSubsystemInput: UEnhancedInputDeveloperSettings::bEnableWorldSubsystem is false, the world subsystem will not be created!
+[2025.11.04-13.02.04:672][928]LogWorld: UWorld::CleanupWorld for World_4, bSessionEnded=true, bCleanupResources=true
+[2025.11.04-13.02.04:672][928]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.11.04-13.02.18:648][754]LogContentBrowser: Deferred new asset folder creation: NewFolder
+[2025.11.04-13.02.18:659][754]LogContentBrowser: Creating deferred item: NewFolder
+[2025.11.04-13.02.18:668][755]LogContentBrowser: Renaming the item being created (Deferred Item: NewFolder).
+[2025.11.04-13.02.21:863][945]LogContentBrowser: Attempting asset rename: NewFolder -> Characters
+[2025.11.04-13.02.21:863][945]LogContentBrowser: End creating deferred item NewFolder
+[2025.11.04-13.02.49:981][183]LogSlate: Window 'Pick Parent Class' being destroyed
+[2025.11.04-13.02.50:002][183]LogContentBrowser: Deferred new asset file creation: NewBlueprint
+[2025.11.04-13.02.50:008][183]LogContentBrowser: Creating deferred item: NewBlueprint
+[2025.11.04-13.02.50:013][183]LogAutomationController: Ignoring very large delta of 23.96 seconds in calls to FAutomationControllerManager::Tick() and not penalizing unresponsive tests
+[2025.11.04-13.02.50:028][185]LogContentBrowser: Renaming the item being created (Deferred Item: NewBlueprint).
+[2025.11.04-13.02.54:847][466]LogContentBrowser: Attempting asset rename: NewBlueprint -> BP_AbilitiesCharacter
+[2025.11.04-13.02.54:854][466]LogContentBrowser: End creating deferred item NewBlueprint
+[2025.11.04-13.02.55:932][531]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.11.04-13.02.56:026][531]LogSavePackage: Moving output files for package: /Game/AbilitiesGame/Characters/BP_AbilitiesCharacter
+[2025.11.04-13.02.56:026][531]LogSavePackage: Moving 'D:/UnrealProjects/AbilitiesGame/AbilitiesGame/Saved/BP_AbilitiesCharacter984E66B44BED7A01B817CEAC3761723D.tmp' to 'D:/UnrealProjects/AbilitiesGame/AbilitiesGame/Content/AbilitiesGame/Characters/BP_AbilitiesCharacter.uasset'
+[2025.11.04-13.02.56:054][531]LogFileHelpers: InternalPromptForCheckoutAndSave took 120 ms (total: 1.11 sec)
+[2025.11.04-13.02.56:055][531]AssetCheck: New page: Asset Save: BP_AbilitiesCharacter
+[2025.11.04-13.02.56:055][531]LogContentValidation: Display: Validating /Script/Engine.Blueprint /Game/AbilitiesGame/Characters/BP_AbilitiesCharacter.BP_AbilitiesCharacter
+[2025.11.04-13.03.07:782][236]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.11.04-13.03.07:898][236]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/AbilitiesGame/Core/GM_AbilitiesGame" FILE="D:/UnrealProjects/AbilitiesGame/AbilitiesGame/Content/AbilitiesGame/Core/GM_AbilitiesGame.uasset" SILENT=true
+[2025.11.04-13.03.07:899][236]LogWorldPartition: Can't find class descriptor '/Game/AbilitiesGame/Core/GM_AbilitiesGame.GM_AbilitiesGame_C' for saving '/Game/AbilitiesGame/Core/GM_AbilitiesGame.GM_AbilitiesGame_C'
+[2025.11.04-13.03.07:900][236]LogWorldPartition: Can't find class descriptor '/Game/AbilitiesGame/Core/GM_AbilitiesGame.GM_AbilitiesGame_C' for saving '/Game/AbilitiesGame/Core/GM_AbilitiesGame.GM_AbilitiesGame_C'
+[2025.11.04-13.03.07:900][236]LogSavePackage: Moving output files for package: /Game/AbilitiesGame/Core/GM_AbilitiesGame
+[2025.11.04-13.03.07:900][236]LogSavePackage: Moving 'D:/UnrealProjects/AbilitiesGame/AbilitiesGame/Saved/GM_AbilitiesGame47511D8D46F2C9FE93D680A233AEA19D.tmp' to 'D:/UnrealProjects/AbilitiesGame/AbilitiesGame/Content/AbilitiesGame/Core/GM_AbilitiesGame.uasset'
+[2025.11.04-13.03.07:928][236]LogFileHelpers: InternalPromptForCheckoutAndSave took 146 ms (total: 1.26 sec)
+[2025.11.04-13.03.07:929][236]AssetCheck: New page: Asset Save: GM_AbilitiesGame
+[2025.11.04-13.03.07:929][236]LogContentValidation: Display: Validating /Script/Engine.Blueprint /Game/AbilitiesGame/Core/GM_AbilitiesGame.GM_AbilitiesGame
+[2025.11.04-13.03.11:665][464]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.11.04-13.03.11:784][464]LogSavePackage: Moving output files for package: /Game/AbilitiesGame/Characters/BP_AbilitiesCharacter
+[2025.11.04-13.03.11:784][464]LogSavePackage: Moving 'D:/UnrealProjects/AbilitiesGame/AbilitiesGame/Saved/BP_AbilitiesCharacter8018CD1546BAC335B0E647B751DA4F44.tmp' to 'D:/UnrealProjects/AbilitiesGame/AbilitiesGame/Content/AbilitiesGame/Characters/BP_AbilitiesCharacter.uasset'
+[2025.11.04-13.03.11:795][464]LogFileHelpers: InternalPromptForCheckoutAndSave took 129 ms (total: 1.39 sec)
+[2025.11.04-13.03.11:796][464]AssetCheck: New page: Asset Save: BP_AbilitiesCharacter
+[2025.11.04-13.03.11:796][464]LogContentValidation: Display: Validating /Script/Engine.Blueprint /Game/AbilitiesGame/Characters/BP_AbilitiesCharacter.BP_AbilitiesCharacter
+[2025.11.04-13.03.15:960][717]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2025.11.04-13.03.15:968][717]LogContentBundle: [ThirdPersonMap(Standalone)] Generating Streaming for 0 Content Bundles.
+[2025.11.04-13.03.15:968][717]LogWorldPartition: Display: GenerateStreaming for 'ThirdPersonMap' started...
+[2025.11.04-13.03.15:975][717]LogWorldPartition: Display: GenerateStreaming for 'ThirdPersonMap' took 6 ms
+[2025.11.04-13.03.15:986][717]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2025.11.04-13.03.15:994][717]PIE: New page: PIE session: ThirdPersonMap (04-11-2025 07:03:15)
+[2025.11.04-13.03.16:001][717]LogPlayLevel: Display: Creating online subsystem for client :Context_7
+[2025.11.04-13.03.16:004][717]LogOnline: OSS: Created online subsystem instance for: :Context_7
+[2025.11.04-13.03.16:072][718]LogPlayLevel: Creating play world package: /Game/ThirdPerson/Maps/UEDPIE_0_ThirdPersonMap
+[2025.11.04-13.03.16:079][718]LogPlayLevel: PIE: StaticDuplicateObject took: (0.007122s)
+[2025.11.04-13.03.16:079][718]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/ThirdPerson/Maps/ThirdPersonMap.ThirdPersonMap to /Game/ThirdPerson/Maps/UEDPIE_0_ThirdPersonMap.ThirdPersonMap (0.007179s)
+[2025.11.04-13.03.16:096][718]LogUObjectHash: Compacting FUObjectHashTables data took   1.22ms
+[2025.11.04-13.03.16:102][718]LogWorldSubsystemInput: UEnhancedInputDeveloperSettings::bEnableWorldSubsystem is false, the world subsystem will not be created!
+[2025.11.04-13.03.16:103][718]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2025.11.04-13.03.16:104][718]LogAIModule: Creating AISystem for world ThirdPersonMap
+[2025.11.04-13.03.16:106][718]LogWorldPartition: ULevel::OnLevelLoaded(ThirdPersonMap)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2025.11.04-13.03.16:106][718]LogWorldPartition: Display: WorldPartition initialize started...
+[2025.11.04-13.03.16:106][718]LogWorldPartition: UWorldPartition::Initialize : World = ThirdPersonMap, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2025.11.04-13.03.16:107][718]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2025.11.04-13.03.16:110][718]LogContentBundle: [ThirdPersonMap(Standalone)] Creating new contrainer.
+[2025.11.04-13.03.16:110][718]LogWorldPartition: Display: WorldPartition initialize took 4 ms (total: 71 ms)
+[2025.11.04-13.03.16:111][718]LogPlayLevel: PIE: World Init took: (0.010432s)
+[2025.11.04-13.03.16:112][718]LogAudio: Display: Creating Audio Device:                 Id: 2, Scope: Unique, Realtime: True
+[2025.11.04-13.03.16:112][718]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.11.04-13.03.16:112][718]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.11.04-13.03.16:112][718]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.11.04-13.03.16:112][718]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.11.04-13.03.16:112][718]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2025.11.04-13.03.16:112][718]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.11.04-13.03.16:112][718]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2025.11.04-13.03.16:112][718]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.11.04-13.03.16:113][718]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.11.04-13.03.16:113][718]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.11.04-13.03.16:113][718]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.11.04-13.03.16:115][718]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2025.11.04-13.03.16:162][718]LogAudioMixer: Display: Using Audio Hardware Device Altavoces (Realtek(R) Audio)
+[2025.11.04-13.03.16:162][718]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.11.04-13.03.16:162][718]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.11.04-13.03.16:162][718]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.11.04-13.03.16:163][718]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=2
+[2025.11.04-13.03.16:163][718]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=2
+[2025.11.04-13.03.16:166][718]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=2
+[2025.11.04-13.03.16:166][718]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=2
+[2025.11.04-13.03.16:166][718]LogInit: FAudioDevice initialized with ID 2.
+[2025.11.04-13.03.16:166][718]LogAudio: Display: Audio Device (ID: 2) registered with world 'ThirdPersonMap'.
+[2025.11.04-13.03.16:166][718]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 2
+[2025.11.04-13.03.16:179][718]LogLoad: Game class is 'GM_AbilitiesGame_C'
+[2025.11.04-13.03.16:181][718]LogWorld: Bringing World /Game/ThirdPerson/Maps/UEDPIE_0_ThirdPersonMap.ThirdPersonMap up for play (max tick rate 0) at 2025.11.04-10.03.16
+[2025.11.04-13.03.16:184][718]LogWorld: Bringing up level for play took: 0.005402
+[2025.11.04-13.03.16:287][718]LogEnhancedInput: Warning: Called AddMappingContext with a null Mapping Context! No changes have been applied.
+[2025.11.04-13.03.16:289][718]PIE: Server logged in
+[2025.11.04-13.03.16:290][718]PIE: Play in editor total start time 0,324 seconds.
+[2025.11.04-13.03.19:499][899]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.11.04-13.03.19:499][899]LogWorld: BeginTearingDown for /Game/ThirdPerson/Maps/UEDPIE_0_ThirdPersonMap
+[2025.11.04-13.03.19:500][899]LogWorld: UWorld::CleanupWorld for ThirdPersonMap, bSessionEnded=true, bCleanupResources=true
+[2025.11.04-13.03.19:500][899]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.11.04-13.03.19:501][899]LogContentBundle: [ThirdPersonMap(Standalone)] Deleting container.
+[2025.11.04-13.03.19:507][899]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2025.11.04-13.03.19:513][899]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.11.04-13.03.19:526][899]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.11.04-13.03.19:526][899]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 2
+[2025.11.04-13.03.19:526][899]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=2
+[2025.11.04-13.03.19:529][899]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=2
+[2025.11.04-13.03.19:537][899]LogUObjectHash: Compacting FUObjectHashTables data took   1.10ms
+[2025.11.04-13.03.19:584][900]LogPlayLevel: Display: Destroying online subsystem :Context_7
+[2025.11.04-13.03.20:826][976]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/AbilitiesGame/Characters/BP_AbilitiesCharacter.BP_AbilitiesCharacter
+[2025.11.04-13.03.20:827][976]LogWorldSubsystemInput: UEnhancedInputDeveloperSettings::bEnableWorldSubsystem is false, the world subsystem will not be created!
+[2025.11.04-13.03.20:827][976]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2025.11.04-13.03.20:989][976]LogViewport: Scene viewport resized to 813x656, mode Windowed.
+[2025.11.04-13.03.30:181][512]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.BP_ThirdPersonCharacter
+[2025.11.04-13.03.30:182][512]LogWorldSubsystemInput: UEnhancedInputDeveloperSettings::bEnableWorldSubsystem is false, the world subsystem will not be created!
+[2025.11.04-13.03.30:182][512]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2025.11.04-13.04.01:760][261]LogSlate: Took 0.000140 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Light.ttf' (167K)
+[2025.11.04-13.04.07:992][626]LogSkeletalMesh: Display: Waiting for skinned assets to be ready 0/1 (SKM_Manny_Simple) ...
+[2025.11.04-13.04.08:087][627]LogWorldSubsystemInput: UEnhancedInputDeveloperSettings::bEnableWorldSubsystem is false, the world subsystem will not be created!
+[2025.11.04-13.04.11:845][855]BlueprintLog: New page: Compile BP_AbilitiesCharacter
+[2025.11.04-13.04.11:904][855]LogUObjectHash: Compacting FUObjectHashTables data took   1.09ms
+[2025.11.04-13.04.12:604][889]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.11.04-13.04.12:651][889]LogWorldSubsystemInput: UEnhancedInputDeveloperSettings::bEnableWorldSubsystem is false, the world subsystem will not be created!
+[2025.11.04-13.04.12:668][889]LogWorldSubsystemInput: UEnhancedInputDeveloperSettings::bEnableWorldSubsystem is false, the world subsystem will not be created!
+[2025.11.04-13.04.12:691][889]LogSavePackage: Moving output files for package: /Game/AbilitiesGame/Characters/BP_AbilitiesCharacter
+[2025.11.04-13.04.12:691][889]LogSavePackage: Moving 'D:/UnrealProjects/AbilitiesGame/AbilitiesGame/Saved/BP_AbilitiesCharacter90D4CBDD42C761786BDD53AF6C396D40.tmp' to 'D:/UnrealProjects/AbilitiesGame/AbilitiesGame/Content/AbilitiesGame/Characters/BP_AbilitiesCharacter.uasset'
+[2025.11.04-13.04.12:697][889]LogFileHelpers: InternalPromptForCheckoutAndSave took 92 ms (total: 1.48 sec)
+[2025.11.04-13.04.12:700][889]AssetCheck: New page: Asset Save: BP_AbilitiesCharacter
+[2025.11.04-13.04.12:700][889]LogContentValidation: Display: Validating /Script/Engine.Blueprint /Game/AbilitiesGame/Characters/BP_AbilitiesCharacter.BP_AbilitiesCharacter
+[2025.11.04-13.05.48:052][546]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 714.026123
+[2025.11.04-13.05.48:245][558]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.11.04-13.05.48:245][558]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 714.203003, Update Interval: 352.203125
+[2025.11.04-13.07.15:212][686]BlueprintLog: New page: Compile BP_AbilitiesCharacter
+[2025.11.04-13.07.15:409][686]LogUObjectHash: Compacting FUObjectHashTables data took   1.27ms
+[2025.11.04-13.07.16:580][721]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.11.04-13.07.16:662][721]LogSavePackage: Moving output files for package: /Game/AbilitiesGame/Characters/BP_AbilitiesCharacter
+[2025.11.04-13.07.16:662][721]LogSavePackage: Moving 'D:/UnrealProjects/AbilitiesGame/AbilitiesGame/Saved/BP_AbilitiesCharacter4971FC764958988F2AF299AB89498F8C.tmp' to 'D:/UnrealProjects/AbilitiesGame/AbilitiesGame/Content/AbilitiesGame/Characters/BP_AbilitiesCharacter.uasset'
+[2025.11.04-13.07.16:678][721]LogFileHelpers: InternalPromptForCheckoutAndSave took 97 ms (total: 1.58 sec)
+[2025.11.04-13.07.16:679][721]AssetCheck: New page: Asset Save: BP_AbilitiesCharacter
+[2025.11.04-13.07.16:679][721]LogContentValidation: Display: Validating /Script/Engine.Blueprint /Game/AbilitiesGame/Characters/BP_AbilitiesCharacter.BP_AbilitiesCharacter
+[2025.11.04-13.07.17:877][796]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2025.11.04-13.07.17:882][796]LogContentBundle: [ThirdPersonMap(Standalone)] Generating Streaming for 0 Content Bundles.
+[2025.11.04-13.07.17:882][796]LogWorldPartition: Display: GenerateStreaming for 'ThirdPersonMap' started...
+[2025.11.04-13.07.17:884][796]LogWorldPartition: Display: GenerateStreaming for 'ThirdPersonMap' took 1 ms (total: 8 ms)
+[2025.11.04-13.07.17:884][796]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2025.11.04-13.07.17:884][796]PIE: New page: PIE session: ThirdPersonMap (04-11-2025 07:07:17)
+[2025.11.04-13.07.17:884][796]LogPlayLevel: Display: Creating online subsystem for client :Context_13
+[2025.11.04-13.07.17:887][796]LogOnline: OSS: Created online subsystem instance for: :Context_13
+[2025.11.04-13.07.17:914][797]LogPlayLevel: Creating play world package: /Game/ThirdPerson/Maps/UEDPIE_0_ThirdPersonMap
+[2025.11.04-13.07.17:918][797]LogPlayLevel: PIE: StaticDuplicateObject took: (0.004059s)
+[2025.11.04-13.07.17:918][797]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/ThirdPerson/Maps/ThirdPersonMap.ThirdPersonMap to /Game/ThirdPerson/Maps/UEDPIE_0_ThirdPersonMap.ThirdPersonMap (0.004099s)
+[2025.11.04-13.07.17:930][797]LogUObjectHash: Compacting FUObjectHashTables data took   1.16ms
+[2025.11.04-13.07.17:930][797]LogWorldSubsystemInput: UEnhancedInputDeveloperSettings::bEnableWorldSubsystem is false, the world subsystem will not be created!
+[2025.11.04-13.07.17:931][797]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2025.11.04-13.07.17:931][797]LogAIModule: Creating AISystem for world ThirdPersonMap
+[2025.11.04-13.07.17:931][797]LogWorldPartition: ULevel::OnLevelLoaded(ThirdPersonMap)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2025.11.04-13.07.17:931][797]LogWorldPartition: Display: WorldPartition initialize started...
+[2025.11.04-13.07.17:931][797]LogWorldPartition: UWorldPartition::Initialize : World = ThirdPersonMap, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2025.11.04-13.07.17:931][797]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2025.11.04-13.07.17:932][797]LogContentBundle: [ThirdPersonMap(Standalone)] Creating new contrainer.
+[2025.11.04-13.07.17:933][797]LogWorldPartition: Display: WorldPartition initialize took 1 ms (total: 72 ms)
+[2025.11.04-13.07.17:933][797]LogPlayLevel: PIE: World Init took: (0.002168s)
+[2025.11.04-13.07.17:933][797]LogAudio: Display: Creating Audio Device:                 Id: 3, Scope: Unique, Realtime: True
+[2025.11.04-13.07.17:933][797]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.11.04-13.07.17:933][797]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.11.04-13.07.17:933][797]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.11.04-13.07.17:933][797]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.11.04-13.07.17:933][797]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2025.11.04-13.07.17:933][797]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.11.04-13.07.17:933][797]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2025.11.04-13.07.17:933][797]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.11.04-13.07.17:933][797]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.11.04-13.07.17:933][797]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.11.04-13.07.17:933][797]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.11.04-13.07.17:936][797]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2025.11.04-13.07.17:979][797]LogAudioMixer: Display: Using Audio Hardware Device Altavoces (Realtek(R) Audio)
+[2025.11.04-13.07.17:980][797]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.11.04-13.07.17:980][797]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.11.04-13.07.17:980][797]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.11.04-13.07.17:980][797]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=3
+[2025.11.04-13.07.17:980][797]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=3
+[2025.11.04-13.07.17:983][797]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=3
+[2025.11.04-13.07.17:983][797]LogInit: FAudioDevice initialized with ID 3.
+[2025.11.04-13.07.17:983][797]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=3
+[2025.11.04-13.07.17:983][797]LogAudio: Display: Audio Device (ID: 3) registered with world 'ThirdPersonMap'.
+[2025.11.04-13.07.17:983][797]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 3
+[2025.11.04-13.07.17:985][797]LogLoad: Game class is 'GM_AbilitiesGame_C'
+[2025.11.04-13.07.17:986][797]LogWorld: Bringing World /Game/ThirdPerson/Maps/UEDPIE_0_ThirdPersonMap.ThirdPersonMap up for play (max tick rate 0) at 2025.11.04-10.07.17
+[2025.11.04-13.07.17:987][797]LogWorld: Bringing up level for play took: 0.001623
+[2025.11.04-13.07.17:989][797]PIE: Server logged in
+[2025.11.04-13.07.17:990][797]PIE: Play in editor total start time 0,107 seconds.
+[2025.11.04-13.07.21:909][ 32]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.11.04-13.07.21:909][ 32]LogWorld: BeginTearingDown for /Game/ThirdPerson/Maps/UEDPIE_0_ThirdPersonMap
+[2025.11.04-13.07.21:909][ 32]LogWorld: UWorld::CleanupWorld for ThirdPersonMap, bSessionEnded=true, bCleanupResources=true
+[2025.11.04-13.07.21:910][ 32]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.11.04-13.07.21:910][ 32]LogContentBundle: [ThirdPersonMap(Standalone)] Deleting container.
+[2025.11.04-13.07.21:914][ 32]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2025.11.04-13.07.21:919][ 32]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.11.04-13.07.21:932][ 32]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2025.11.04-13.07.21:932][ 32]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 3
+[2025.11.04-13.07.21:932][ 32]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=3
+[2025.11.04-13.07.21:934][ 32]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=3
+[2025.11.04-13.07.21:939][ 32]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.11.04-13.07.21:943][ 32]LogUObjectHash: Compacting FUObjectHashTables data took   1.09ms
+[2025.11.04-13.07.21:988][ 34]LogPlayLevel: Display: Destroying online subsystem :Context_13
+[2025.11.04-13.07.33:746][741]LogSlateStyle: Warning: Missing Resource from 'CoreStyle' Style: 'Unable to find Color 'DefaultForeground'.'
+[2025.11.04-13.07.40:582][146]BlueprintLog: New page: Compile BP_AbilitiesCharacter
+[2025.11.04-13.07.40:784][146]LogUObjectHash: Compacting FUObjectHashTables data took   1.50ms
+[2025.11.04-13.07.41:813][172]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.11.04-13.07.41:909][172]LogSavePackage: Moving output files for package: /Game/AbilitiesGame/Characters/BP_AbilitiesCharacter
+[2025.11.04-13.07.41:909][172]LogSavePackage: Moving 'D:/UnrealProjects/AbilitiesGame/AbilitiesGame/Saved/BP_AbilitiesCharacterACB53E97470A38FFD05C71BEE110BB46.tmp' to 'D:/UnrealProjects/AbilitiesGame/AbilitiesGame/Content/AbilitiesGame/Characters/BP_AbilitiesCharacter.uasset'
+[2025.11.04-13.07.41:927][172]LogFileHelpers: InternalPromptForCheckoutAndSave took 113 ms (total: 1.69 sec)
+[2025.11.04-13.07.41:928][172]AssetCheck: New page: Asset Save: BP_AbilitiesCharacter
+[2025.11.04-13.07.41:928][172]LogContentValidation: Display: Validating /Script/Engine.Blueprint /Game/AbilitiesGame/Characters/BP_AbilitiesCharacter.BP_AbilitiesCharacter
+[2025.11.04-13.07.47:451][506]BlueprintLog: New page: Compile BP_AbilitiesCharacter
+[2025.11.04-13.07.47:650][506]LogUObjectHash: Compacting FUObjectHashTables data took   1.08ms
+[2025.11.04-13.07.48:881][545]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.11.04-13.07.48:984][545]LogSavePackage: Moving output files for package: /Game/AbilitiesGame/Characters/BP_AbilitiesCharacter
+[2025.11.04-13.07.48:984][545]LogSavePackage: Moving 'D:/UnrealProjects/AbilitiesGame/AbilitiesGame/Saved/BP_AbilitiesCharacter865A073F42379ABC7D985BA99C1B5E55.tmp' to 'D:/UnrealProjects/AbilitiesGame/AbilitiesGame/Content/AbilitiesGame/Characters/BP_AbilitiesCharacter.uasset'
+[2025.11.04-13.07.48:994][545]LogFileHelpers: InternalPromptForCheckoutAndSave took 112 ms (total: 1.80 sec)
+[2025.11.04-13.07.48:995][545]AssetCheck: New page: Asset Save: BP_AbilitiesCharacter
+[2025.11.04-13.07.48:995][545]LogContentValidation: Display: Validating /Script/Engine.Blueprint /Game/AbilitiesGame/Characters/BP_AbilitiesCharacter.BP_AbilitiesCharacter
+[2025.11.04-13.07.52:311][747]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2025.11.04-13.07.52:316][747]LogContentBundle: [ThirdPersonMap(Standalone)] Generating Streaming for 0 Content Bundles.
+[2025.11.04-13.07.52:318][747]LogWorldPartition: Display: GenerateStreaming for 'ThirdPersonMap' started...
+[2025.11.04-13.07.52:318][747]LogWorldPartition: Display: GenerateStreaming for 'ThirdPersonMap' took 1 ms (total: 10 ms)
+[2025.11.04-13.07.52:318][747]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2025.11.04-13.07.52:318][747]PIE: New page: PIE session: ThirdPersonMap (04-11-2025 07:07:52)
+[2025.11.04-13.07.52:318][747]LogPlayLevel: Display: Creating online subsystem for client :Context_14
+[2025.11.04-13.07.52:321][747]LogOnline: OSS: Created online subsystem instance for: :Context_14
+[2025.11.04-13.07.52:347][748]LogPlayLevel: Creating play world package: /Game/ThirdPerson/Maps/UEDPIE_0_ThirdPersonMap
+[2025.11.04-13.07.52:351][748]LogPlayLevel: PIE: StaticDuplicateObject took: (0.003828s)
+[2025.11.04-13.07.52:351][748]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/ThirdPerson/Maps/ThirdPersonMap.ThirdPersonMap to /Game/ThirdPerson/Maps/UEDPIE_0_ThirdPersonMap.ThirdPersonMap (0.003869s)
+[2025.11.04-13.07.52:363][748]LogUObjectHash: Compacting FUObjectHashTables data took   1.16ms
+[2025.11.04-13.07.52:364][748]LogWorldSubsystemInput: UEnhancedInputDeveloperSettings::bEnableWorldSubsystem is false, the world subsystem will not be created!
+[2025.11.04-13.07.52:364][748]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2025.11.04-13.07.52:365][748]LogAIModule: Creating AISystem for world ThirdPersonMap
+[2025.11.04-13.07.52:365][748]LogWorldPartition: ULevel::OnLevelLoaded(ThirdPersonMap)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2025.11.04-13.07.52:365][748]LogWorldPartition: Display: WorldPartition initialize started...
+[2025.11.04-13.07.52:365][748]LogWorldPartition: UWorldPartition::Initialize : World = ThirdPersonMap, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2025.11.04-13.07.52:365][748]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2025.11.04-13.07.52:366][748]LogContentBundle: [ThirdPersonMap(Standalone)] Creating new contrainer.
+[2025.11.04-13.07.52:366][748]LogWorldPartition: Display: WorldPartition initialize took 1 ms (total: 74 ms)
+[2025.11.04-13.07.52:366][748]LogPlayLevel: PIE: World Init took: (0.002124s)
+[2025.11.04-13.07.52:366][748]LogAudio: Display: Creating Audio Device:                 Id: 4, Scope: Unique, Realtime: True
+[2025.11.04-13.07.52:366][748]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.11.04-13.07.52:366][748]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.11.04-13.07.52:366][748]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.11.04-13.07.52:367][748]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.11.04-13.07.52:367][748]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2025.11.04-13.07.52:367][748]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.11.04-13.07.52:367][748]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2025.11.04-13.07.52:367][748]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.11.04-13.07.52:368][748]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.11.04-13.07.52:368][748]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.11.04-13.07.52:368][748]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.11.04-13.07.52:370][748]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2025.11.04-13.07.52:411][748]LogAudioMixer: Display: Using Audio Hardware Device Altavoces (Realtek(R) Audio)
+[2025.11.04-13.07.52:412][748]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.11.04-13.07.52:412][748]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.11.04-13.07.52:412][748]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.11.04-13.07.52:412][748]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=4
+[2025.11.04-13.07.52:413][748]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=4
+[2025.11.04-13.07.52:415][748]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=4
+[2025.11.04-13.07.52:415][748]LogInit: FAudioDevice initialized with ID 4.
+[2025.11.04-13.07.52:415][748]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=4
+[2025.11.04-13.07.52:415][748]LogAudio: Display: Audio Device (ID: 4) registered with world 'ThirdPersonMap'.
+[2025.11.04-13.07.52:415][748]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 4
+[2025.11.04-13.07.52:417][748]LogLoad: Game class is 'GM_AbilitiesGame_C'
+[2025.11.04-13.07.52:419][748]LogWorld: Bringing World /Game/ThirdPerson/Maps/UEDPIE_0_ThirdPersonMap.ThirdPersonMap up for play (max tick rate 0) at 2025.11.04-10.07.52
+[2025.11.04-13.07.52:419][748]LogWorld: Bringing up level for play took: 0.001606
+[2025.11.04-13.07.52:430][748]PIE: Server logged in
+[2025.11.04-13.07.52:430][748]PIE: Play in editor total start time 0,114 seconds.
+[2025.11.04-13.07.59:770][188]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.11.04-13.07.59:770][188]LogWorld: BeginTearingDown for /Game/ThirdPerson/Maps/UEDPIE_0_ThirdPersonMap
+[2025.11.04-13.07.59:770][188]LogWorld: UWorld::CleanupWorld for ThirdPersonMap, bSessionEnded=true, bCleanupResources=true
+[2025.11.04-13.07.59:771][188]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.11.04-13.07.59:771][188]LogContentBundle: [ThirdPersonMap(Standalone)] Deleting container.
+[2025.11.04-13.07.59:774][188]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2025.11.04-13.07.59:780][188]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.11.04-13.07.59:794][188]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2025.11.04-13.07.59:794][188]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 4
+[2025.11.04-13.07.59:794][188]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=4
+[2025.11.04-13.07.59:796][188]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=4
+[2025.11.04-13.07.59:802][188]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.11.04-13.07.59:804][188]LogUObjectHash: Compacting FUObjectHashTables data took   1.08ms
+[2025.11.04-13.07.59:838][189]LogPlayLevel: Display: Destroying online subsystem :Context_14

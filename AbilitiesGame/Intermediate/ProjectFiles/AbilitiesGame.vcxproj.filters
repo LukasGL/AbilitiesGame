@@ -57,10 +57,22 @@
     <Filter Include="Source\AbilitiesGame\Core">
       <UniqueIdentifier>{BE07B67B-4143-3D9A-8C21-A0114A3C0B15}</UniqueIdentifier>
     </Filter>
+    <ClCompile Include="..\..\Source\AbilitiesGame\Core\AGAbilitiesCharacter.cpp">
+      <Filter>Source\AbilitiesGame\Core</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\AbilitiesGame\Core\AGAbilitiesCharacter.h">
+      <Filter>Source\AbilitiesGame\Core</Filter>
+    </ClInclude>
     <ClCompile Include="..\..\Source\AbilitiesGame\Core\AGGameMode_Base.cpp">
       <Filter>Source\AbilitiesGame\Core</Filter>
     </ClCompile>
     <ClInclude Include="..\..\Source\AbilitiesGame\Core\AGGameMode_Base.h">
+      <Filter>Source\AbilitiesGame\Core</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\AbilitiesGame\Core\AGPlayerController_Base.cpp">
+      <Filter>Source\AbilitiesGame\Core</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\AbilitiesGame\Core\AGPlayerController_Base.h">
       <Filter>Source\AbilitiesGame\Core</Filter>
     </ClInclude>
   </ItemGroup>
