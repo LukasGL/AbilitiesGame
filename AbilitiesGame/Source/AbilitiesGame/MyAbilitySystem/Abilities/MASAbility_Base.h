@@ -6,6 +6,7 @@
 #include "UObject/NoExportTypes.h"
 #include "MASAbility_Base.generated.h"
 
+class UMyAbilitySystemComponent;
 class AMASCharacterStats;
 /**
  * 
@@ -31,6 +32,15 @@ protected:
 	UFUNCTION(BlueprintCallable)
 	bool CanEnd();
 
+	UFUNCTION(BlueprintCallable)
+	void HandleCooldown(UMyAbilitySystemComponent* MASComponent);
+
+	UPROPERTY()
+	FTimerHandle CooldownTimerHandle;
+
+	UFUNCTION(BlueprintCallable)
+	void OnCooldownEnded(UMyAbilitySystemComponent* MASComponent);
+
 public:
 	UFUNCTION(BlueprintCallable)
 	void ActivateAbility();
@@ -43,5 +53,8 @@ public:
 
 	UFUNCTION(BlueprintCallable)
 	void ApplyCosts(AMASCharacterStats* CharacterStats);
+
+	UFUNCTION(BlueprintCallable)
+	void CommitAbility();
 	
 };
