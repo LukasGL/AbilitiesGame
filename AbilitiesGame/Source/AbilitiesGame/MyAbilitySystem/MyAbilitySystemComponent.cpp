@@ -6,6 +6,7 @@
 #include "MASCharacterStats.h"
 #include "Abilities/MASAbility_Base.h"
 #include "GameFramework/Character.h"
+#include "GameFramework/CharacterMovementComponent.h"
 #include "Net/UnrealNetwork.h"
 
 // Sets default values for this component's properties
@@ -149,5 +150,69 @@ void UMyAbilitySystemComponent::TickComponent(float DeltaTime, ELevelTick TickTy
 	Super::TickComponent(DeltaTime, TickType, ThisTickFunction);
 
 	// ...
+}
+
+void UMyAbilitySystemComponent::AddEffectTagsV2(FMASEffect_BaseV2 Effect)
+{
+	for (FName Tag : Effect.TagsToGive)
+	{
+		OwnedTags.AddUnique(Tag);
+	}
+}
+
+void UMyAbilitySystemComponent::ApplyEffectV2(FMASEffect_BaseV2 Effect)
+{
+	AddEffectTagsV2(Effect);
+	HandleEffectDurationV2(Effect);
+	CheckMovementBlockingV2(Effect);
+}
+
+void UMyAbilitySystemComponent::HandleEffectDurationV2(FMASEffect_BaseV2 Effect)
+{
+	if (Effect.Duration>0)
+	{
+		FTimerHandle EffectTimerHandle;
+		
+		FTimerDelegate EffectTimerCallback;
+		EffectTimerCallback.BindUObject(this, &UMyAbilitySystemComponent::RevokeTagsFromEffectV2, Effect);
+
+		GetWorld()->GetTimerManager().SetTimer(EffectTimerHandle, EffectTimerCallback, Effect.Duration, false);
+	}
+}
+
+void UMyAbilitySystemComponent::RevokeTagsFromEffectV2(FMASEffect_BaseV2 Effect)
+{
+	for (FName Tag : Effect.TagsToGive)
+	{
+		OwnedTags.Remove(Tag);
+	}
+}
+
+void UMyAbilitySystemComponent::CheckMovementBlockingV2(FMASEffect_BaseV2 Effect)
+{
+	if (Effect.TagsToGive.Contains(FName("BlockMovement")))
+	{
+		if (ACharacter* Character = Cast<ACharacter>(GetOwner()))
+		{
+			Character->GetCharacterMovement()->DisableMovement();
+			
+			FTimerHandle MovDisTimerHandle;
+		
+			FTimerDelegate MovDisCallback;
+			MovDisCallback.BindUObject(this, &UMyAbilitySystemComponent::RevokeTagsFromEffectV2, Effect);
+
+			GetWorld()->GetTimerManager().SetTimer(
+				MovDisTimerHandle,
+				[this]() { // This is the lambda expression
+					if (ACharacter* Character = Cast<ACharacter>(GetOwner()))
+					{
+						Character->GetCharacterMovement()->SetMovementMode(MOVE_Walking);
+					}
+				},
+				Effect.Duration, // Time in seconds before the timer fires
+				false // Set to true for a looping timer, false for a one-shot timer
+			);
+		}
+	}
 }
 

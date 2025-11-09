@@ -16,6 +16,10 @@ UCLASS()
 class ABILITIESGAME_API AAGAbilitiesCharacter : public ACharacter
 {
 	GENERATED_BODY()
+
+	/** My Ability System Component */
+	
+	
 	/** Camera boom positioning the camera behind the character */
 	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = Camera, meta = (AllowPrivateAccess = "true"))
 	USpringArmComponent* CameraBoom;

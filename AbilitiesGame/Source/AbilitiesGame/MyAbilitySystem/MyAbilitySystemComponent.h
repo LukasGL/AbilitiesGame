@@ -6,6 +6,17 @@
 #include "Components/ActorComponent.h"
 #include "MyAbilitySystemComponent.generated.h"
 
+USTRUCT(BlueprintType)
+struct FMASEffect_BaseV2
+{
+	GENERATED_BODY()
+
+	UPROPERTY(EditAnywhere, BlueprintReadWrite)
+	TArray<FName> TagsToGive;
+
+	UPROPERTY(EditAnywhere, BlueprintReadWrite)
+	float Duration;
+};
 
 class AMASAbility_Base;
 
@@ -51,6 +62,20 @@ public:
 	bool CheckStatsRequirements(TSubclassOf<AMASAbility_Base> AbilityClass);
 	UFUNCTION(BlueprintCallable)
 	bool CheckInCooldown(TSubclassOf<AMASAbility_Base> AbilityClass);
+
+
+	// TAGS
+	UFUNCTION(BlueprintCallable)
+	void AddEffectTagsV2(FMASEffect_BaseV2 Effect);
+	UFUNCTION(BlueprintCallable)
+	void ApplyEffectV2(FMASEffect_BaseV2 Effect);
+	UFUNCTION(BlueprintCallable)
+	void HandleEffectDurationV2(FMASEffect_BaseV2 Effect);
+	UFUNCTION(BlueprintCallable)
+	void RevokeTagsFromEffectV2(FMASEffect_BaseV2 Effect);
+	UFUNCTION(BlueprintCallable)
+	void CheckMovementBlockingV2(FMASEffect_BaseV2 Effect);
+	
 
 protected:
 	// Called when the game starts
