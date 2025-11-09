@@ -12,6 +12,7 @@
 #include "EnhancedInputSubsystems.h"
 #include "InputActionValue.h"
 #include "AbilitiesGame/AbilitiesGameCharacter.h"
+#include "AbilitiesGame/MyAbilitySystem/MyAbilitySystemComponent.h"
 
 // Sets default values
 AAGAbilitiesCharacter::AAGAbilitiesCharacter()
@@ -53,6 +54,8 @@ AAGAbilitiesCharacter::AAGAbilitiesCharacter()
 
 	// Note: The skeletal mesh and anim blueprint references on the Mesh component (inherited from Character) 
 	// are set in the derived blueprint asset named ThirdPersonCharacter (to avoid direct content references in C++)
+
+	AbilitySystemComponent = CreateDefaultSubobject<UMyAbilitySystemComponent>(TEXT("AbilitySystemComponent"));
 
 }
 
