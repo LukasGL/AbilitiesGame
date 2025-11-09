@@ -3,6 +3,8 @@
 
 #include "MyAbilitySystemComponent.h"
 
+#include "Net/UnrealNetwork.h"
+
 // Sets default values for this component's properties
 UMyAbilitySystemComponent::UMyAbilitySystemComponent()
 {
