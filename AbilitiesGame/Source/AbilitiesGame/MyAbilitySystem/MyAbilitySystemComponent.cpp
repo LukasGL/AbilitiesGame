@@ -4,6 +4,8 @@
 #include "MyAbilitySystemComponent.h"
 
 #include "MASCharacterStats.h"
+#include "Abilities/MASAbility_Base.h"
+#include "GameFramework/Character.h"
 #include "Net/UnrealNetwork.h"
 
 // Sets default values for this component's properties
@@ -26,6 +28,104 @@ void UMyAbilitySystemComponent::GetLifetimeReplicatedProps(TArray<FLifetimePrope
 	DOREPLIFETIME(UMyAbilitySystemComponent, OwnedTags);
 	DOREPLIFETIME(UMyAbilitySystemComponent, CooldownArray);
 	DOREPLIFETIME(UMyAbilitySystemComponent, CharacterStats);
+}
+
+void UMyAbilitySystemComponent::TryToActivateAbility(TSubclassOf<AMASAbility_Base> AbilityClass)
+{
+	ACharacter* Character = Cast<ACharacter>(GetOwner());
+	if (!Character) return;
+
+	if (Character->IsLocallyControlled())
+	{
+		TTAA_Server(AbilityClass);
+
+		if (!Character->HasAuthority())
+		{
+			TryToActivateAbility_Local(AbilityClass);
+		}
+	}
+}
+
+void UMyAbilitySystemComponent::TTAA_Server_Implementation(TSubclassOf<AMASAbility_Base> AbilityClass)
+{
+	if (GetOwner()->HasAuthority())
+	{
+		TryToActivateAbility_Local(AbilityClass);
+	}
+}
+
+void UMyAbilitySystemComponent::TryToActivateAbility_Local(TSubclassOf<AMASAbility_Base> AbilityClass)
+{
+	FActorSpawnParameters SpawnParams;
+	SpawnParams.Owner = GetOwner();
+	AMASAbility_Base* NewAbility = GetWorld()->SpawnActor<AMASAbility_Base>(AbilityClass, SpawnParams);
+
+	if (!CheckRequirements(AbilityClass))
+	{
+		NewAbility->Destroy();
+		return;
+	}
+
+	SetAbilityVariables(NewAbility);
+	NewAbility->ActivateAbility();
+}
+
+void UMyAbilitySystemComponent::SetAbilityVariables(AMASAbility_Base* NewAbility)
+{
+	NewAbility->ActorOwner = GetOwner();
+}
+
+bool UMyAbilitySystemComponent::CheckRequirements(TSubclassOf<AMASAbility_Base> AbilityClass)
+{
+	if (CheckHasBlockingTags(AbilityClass))
+	{
+		return false;
+	}
+
+	if (!CheckStatsRequirements(AbilityClass))
+	{
+		return false;
+	}
+
+	if (CheckInCooldown(AbilityClass))
+	{
+		return false;
+	}
+
+	return true;
+}
+
+bool UMyAbilitySystemComponent::CheckHasBlockingTags(TSubclassOf<AMASAbility_Base> AbilityClass)
+{
+	bool result = false;
+	
+	TArray<FName> AbilityBlockingTags = AbilityClass.GetDefaultObject()->BlockingTagsV2;
+
+	for (FName Tag : AbilityBlockingTags)
+	{
+		if (OwnedTags.Contains(Tag))
+		{
+			result = true;
+			break;
+		}
+	}
+
+	return result;
+}
+
+bool UMyAbilitySystemComponent::CheckStatsRequirements(TSubclassOf<AMASAbility_Base> AbilityClass)
+{
+	if (!CharacterStats) return false;
+
+	bool HasEnoughMana = CharacterStats->CurrentMana >= (AbilityClass.GetDefaultObject()->ManaCost * -1.f);
+	bool HasEnoughStamina = CharacterStats->CurrentStamina >= (AbilityClass.GetDefaultObject()->StaminaCost * -1.f);
+
+	return HasEnoughMana && HasEnoughStamina;
+}
+
+bool UMyAbilitySystemComponent::CheckInCooldown(TSubclassOf<AMASAbility_Base> AbilityClass)
+{
+	return CooldownArray.Contains(AbilityClass);
 }
 
 // Called when the game starts

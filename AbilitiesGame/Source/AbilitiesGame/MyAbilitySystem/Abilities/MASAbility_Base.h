@@ -18,10 +18,7 @@ class ABILITIESGAME_API AMASAbility_Base : public AActor
 
 protected:
 
-	UPROPERTY(EditAnywhere, BlueprintReadWrite)
-	float ManaCost;
-	UPROPERTY(EditAnywhere, BlueprintReadWrite)
-	float StaminaCost;
+	
 
 	UPROPERTY(EditAnywhere, BlueprintReadWrite)
 	float CooldownTime;
@@ -42,6 +39,16 @@ protected:
 	void OnCooldownEnded(UMyAbilitySystemComponent* MASComponent);
 
 public:
+	UPROPERTY(EditAnywhere, BlueprintReadWrite)
+	AActor* ActorOwner;
+
+	UPROPERTY(EditAnywhere, BlueprintReadWrite)
+	float ManaCost;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite)
+	float StaminaCost;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite)
+	TArray<FName> BlockingTagsV2;
+	
 	UFUNCTION(BlueprintCallable)
 	void ActivateAbility();
 

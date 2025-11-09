@@ -32,6 +32,26 @@ public:
 
 	virtual void GetLifetimeReplicatedProps(TArray<FLifetimeProperty>& OutLifetimeProps) const override;
 
+	UFUNCTION(BlueprintCallable)
+	void TryToActivateAbility(TSubclassOf<AMASAbility_Base> AbilityClass);
+	UFUNCTION(BlueprintCallable, Server, Reliable)
+	void TTAA_Server(TSubclassOf<AMASAbility_Base> AbilityClass);
+
+	UFUNCTION(BlueprintCallable)
+	void TryToActivateAbility_Local(TSubclassOf<AMASAbility_Base> AbilityClass);
+
+	UFUNCTION(BlueprintCallable)
+	void SetAbilityVariables(AMASAbility_Base* NewAbility);
+
+	UFUNCTION(BlueprintCallable)
+	bool CheckRequirements(TSubclassOf<AMASAbility_Base> AbilityClass);
+	UFUNCTION(BlueprintCallable)
+	bool CheckHasBlockingTags(TSubclassOf<AMASAbility_Base> AbilityClass);
+	UFUNCTION(BlueprintCallable)
+	bool CheckStatsRequirements(TSubclassOf<AMASAbility_Base> AbilityClass);
+	UFUNCTION(BlueprintCallable)
+	bool CheckInCooldown(TSubclassOf<AMASAbility_Base> AbilityClass);
+
 protected:
 	// Called when the game starts
 	virtual void BeginPlay() override;
