@@ -6,6 +6,7 @@
 #include "UObject/NoExportTypes.h"
 #include "MASAbility_Base.generated.h"
 
+class AMASCharacterStats;
 /**
  * 
  */
@@ -13,5 +14,34 @@ UCLASS(Blueprintable)
 class ABILITIESGAME_API AMASAbility_Base : public AActor
 {
 	GENERATED_BODY()
+
+protected:
+
+	UPROPERTY(EditAnywhere, BlueprintReadWrite)
+	float ManaCost;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite)
+	float StaminaCost;
+
+	UPROPERTY(EditAnywhere, BlueprintReadWrite)
+	float CooldownTime;
+
+	UPROPERTY(EditAnywhere, BlueprintReadWrite)
+	bool CooldownFlag;
+
+	UFUNCTION(BlueprintCallable)
+	bool CanEnd();
+
+public:
+	UFUNCTION(BlueprintCallable)
+	void ActivateAbility();
+
+	UFUNCTION(BlueprintCallable)
+	void EndAbility();
+	
+	UFUNCTION(BlueprintImplementableEvent)
+	void BP_ActivateAbility();
+
+	UFUNCTION(BlueprintCallable)
+	void ApplyCosts(AMASCharacterStats* CharacterStats);
 	
 };
